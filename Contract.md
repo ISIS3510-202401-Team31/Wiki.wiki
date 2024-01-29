@@ -1,4 +1,3 @@
-# **Our Contract**
 
 The contract of the team was established with the following rules:
 1. Maintain the responsibility with the Micro Sprints weekly.
