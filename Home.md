@@ -14,7 +14,7 @@
 4. University/ Marketplace Bartering App
 
 **Table of content**
-- Contract
+- [Wiki.Contract] Contract
 - Sprint 1
   * MS1
   * MS2
