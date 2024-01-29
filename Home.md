@@ -11,10 +11,10 @@
 1. Campus Interactive Map Application
 2. University Gastronomic Offer
 3. Green Campus
-4. University/ Marketplace Bartering App
+4. University/ Marketplace Bartering App [github.com/](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Contract)
 
 **Table of content**
-- [Wiki.Contract] Contract
+- Contract
 - Sprint 1
   * MS1
   * MS2
