@@ -7,3 +7,4 @@ The contract of the team was established with the following rules:
 5. Participate actively in team meetings and contribute constructively to discussions and decision-making processes.
 6. Maintain a positive and respectful work environment, fostering creativity and active participation from all team members.
 7. Establish clear and direct communication, avoiding misunderstandings, and promoting the swift resolution of conflicts to maintain a harmonious work environment.
+8. In the case that a problem arises and you cannot be present for a meeting or cannot carry out an activity, communicate it as early as possible.
