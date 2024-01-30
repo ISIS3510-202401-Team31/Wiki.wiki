@@ -46,4 +46,15 @@ To get some insights, we did interviews and set up interview guidelines for each
 **Interviews Evidence**
 
 
-_Mariana:_ [Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14105299/Nicolas.Camargo.Interview.Transcription.-.By.Mariana.Diaz.pdf)
+_Mariana:_ [Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/W-iki/files/14105299/Nicolas.Camargo.Interview.Transcription.-.By.Mariana.Diaz.pdf)
+
+
+_Nicolas_:
+
+_David_:
+
+_Daniel_:
+
+_Jesús_:
+
+_Carlos_:
