@@ -7,7 +7,7 @@ This is the Wiki for our Mobile App Development Course
 * Nicolás Maldonado - n.maldonado2@uniandes.edu.co - https://github.com/NicoMB22
 * David Rincón - d.rinconc@uniandes.edu.co - https://github.com/drincon13
 * Jesús Davila - j.davilap@uniandes.edu.co - https://github.com/L1nkM3tal555
-* Carlos Pinto - cj.pinto@uniandes.edu.co - https://github.com/CarlosPRodriguez)
+* Carlos Pinto - cj.pinto@uniandes.edu.co - https://github.com/CarlosPRodriguez
 
 ## **Table of content**
 
