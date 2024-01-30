@@ -9,7 +9,8 @@ This is the Wiki for our Mobile App Development Course
 * Jesús Davila - j.davilap@uniandes.edu.co - https://github.com/L1nkM3tal555
 * Carlos Pinto - cj.pinto@uniandes.edu.co - https://github.com/CarlosPRodriguez)
 
-**Table of content**
+## **Table of content**
+
 - [Contract](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Contract)
 - [Sprint 1](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-1)
   * [MS1](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-1#ms1)
