@@ -52,7 +52,7 @@ _Nicolas_:
 
 _David_: https://uniandes-my.sharepoint.com/:v:/g/personal/d_rinconc_uniandes_edu_co/EUBGxyNQ99NBt7CDRirNaUAB_Z2_seIQfMSmdn2303AVJw
 
-_Daniel_: [Maria Fernanda Moreira Interview Transcription - By Daniel García.pdf](Files/Interview_Transcription_Daniel_Garcia.pdf)
+_Daniel_: [Maria Fernanda Moreira Interview Transcription - By Daniel García.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Interview_Transcription_Daniel_Garcia.pdf)
 
 _Jesús_:
 
