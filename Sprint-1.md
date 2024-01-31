@@ -48,7 +48,8 @@ To get some insights, we did interviews and set up interview guidelines for each
 
 _Mariana_:[Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14114174/Nicolas.Camargo.Interview.Transcription.-.By.Mariana.Diaz.pdf)
 
-_Nicolas_:
+_Nicolas_: [Maria Jose Bautista Interview Transcript - By Nicolás Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118275/Maria.Jose.Bautista.Interview.Transcript.-.By.Nicolas.Maldonado.pdf)
+
 
 _David_: https://uniandes-my.sharepoint.com/:v:/g/personal/d_rinconc_uniandes_edu_co/EUBGxyNQ99NBt7CDRirNaUAB_Z2_seIQfMSmdn2303AVJw
 
