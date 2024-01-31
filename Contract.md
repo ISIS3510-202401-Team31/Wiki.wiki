@@ -11,3 +11,4 @@ The contract of the team was established with the following rules:
 9. Thoroughly study the chosen programming language to comprehend it fully for effective application development.
 10. Document code, including comments and documentation, to facilitate understanding and future maintenance by team members.
 11. Test code to ensure functionality, reliability and user satisfaction.
+12. Adhere to Coding Standards and Best Practices.
