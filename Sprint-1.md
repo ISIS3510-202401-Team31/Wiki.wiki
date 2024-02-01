@@ -53,13 +53,36 @@ _Evidence_:[Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](htt
 _Analysis_: [Nicolas Interview Analysis.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118861/Nicolas.Interview.Analysis.pdf)
 
 
-_Nicolas_: [Maria Jose Bautista Interview Transcript - By Nicolás Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118275/Maria.Jose.Bautista.Interview.Transcript.-.By.Nicolas.Maldonado.pdf)
+**_Nicolas_**
+
+_Evidence_: [Maria Jose Bautista Interview Transcript - By Nicolás Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118275/Maria.Jose.Bautista.Interview.Transcript.-.By.Nicolas.Maldonado.pdf)
+
+_Analysis_:
 
 
-_David_: https://uniandes-my.sharepoint.com/:v:/g/personal/d_rinconc_uniandes_edu_co/EUBGxyNQ99NBt7CDRirNaUAB_Z2_seIQfMSmdn2303AVJw
+**_David_**
 
-_Daniel_: [Maria Fernanda Moreira Interview Transcription - By Daniel García.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Interview_Transcription_Daniel_Garcia.pdf)
+_Evidence_: https://uniandes-my.sharepoint.com/:v:/g/personal/d_rinconc_uniandes_edu_co/EUBGxyNQ99NBt7CDRirNaUAB_Z2_seIQfMSmdn2303AVJw
 
-_Jesús_:
+_Analysis_:
 
-_Carlos_:
+
+**_Daniel_**
+
+_Evidence_: [Maria Fernanda Moreira Interview Transcription - By Daniel García.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Interview_Transcription_Daniel_Garcia.pdf)
+
+_Analysis_:
+
+
+**_Jesús_**
+
+_Evidence_: 
+
+_Analysis_:
+
+**_Carlos_**
+
+_Evidence_: 
+
+_Analysis_:
+
