@@ -21,7 +21,7 @@ Within this sprint we defined our team group and the platforms we wanted to use,
 
 For this Micro Sprint the objective was to "explore different methods and models for analyzing the context of a problem and describing potential solutions". For this, we chose 4 different problems to analyze:
 
-**Problems:**
+##**Problems:**
 
 1. Campus Interactive Map Application
 2. University Gastronomic Offer
@@ -30,20 +30,20 @@ For this Micro Sprint the objective was to "explore different methods and models
 
 After defining the four problems, we wanted to simplify them to just two (one for each platform group). This way, we could dig deeper and have better insights about each issue since we had multiple opinions on the same problem. Here's how we split it up
 
-**Interview Problems**
+## **Interview Problems**
 
 1. Campus Interactive Map Application (Kotlin Group)
 2. University Gastronomic Offer (Flutter Group)
 
 To get some insights, we did interviews and set up interview guidelines for each problem. This helped us ask questions in a consistent way, making it easier to come up with meaningful findings in our study.
 
-**Interview Structure**
+## **Interview Structure**
 
 [Interactive Map Interview Structure.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14101190/Interactive.Map.Interview.Structure.pdf)
 
 [Gastronomic Offer Interview Structure.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14101198/Gastronomic.Offer.Interview.Structure.pdf)
 
-**Interviews Evidence**
+## **Interviews Evidence**
 
 
 **_Mariana_**
