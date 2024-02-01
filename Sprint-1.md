@@ -64,7 +64,7 @@ _Analysis_: [Interview Analysis.pdf](https://github.com/ISIS3510-202401-Team31/W
 
 _Evidence_: [Felipe Nuñez Interview Video - By David Rincón](https://uniandes-my.sharepoint.com/:v:/g/personal/d_rinconc_uniandes_edu_co/EUBGxyNQ99NBt7CDRirNaUAB_Z2_seIQfMSmdn2303AVJw)
 
-_Analysis_:
+_Analysis_:[Interview Analysis.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14130236/Interview.Analysis.pdf)
 
 
 **_Daniel_**
