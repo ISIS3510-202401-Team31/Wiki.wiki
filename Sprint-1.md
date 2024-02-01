@@ -21,7 +21,7 @@ Within this sprint we defined our team group and the platforms we wanted to use,
 
 For this Micro Sprint the objective was to "explore different methods and models for analyzing the context of a problem and describing potential solutions". For this, we chose 4 different problems to analyze:
 
-##**Problems:**
+## **Problems:**
 
 1. Campus Interactive Map Application
 2. University Gastronomic Offer
