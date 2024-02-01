@@ -92,4 +92,4 @@ _Analysis_:
 
 ### **User Journey Maps**
 
-_Interactive Map App_:
+_Interactive Map App_: [User Journey Map Interactive App](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/User_Journey_Map.pdf)
