@@ -88,4 +88,6 @@ _Evidence_: [Mariana Ortega Interview Transcript - By Carlos Pinto.pdf](https://
 
 
 _Analysis_:
+[Interview Analysis by Carlos.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14129686/Interview.Analysis.by.Carlos.pdf)
+
 
