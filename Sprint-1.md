@@ -46,7 +46,12 @@ To get some insights, we did interviews and set up interview guidelines for each
 **Interviews Evidence**
 
 
-_Mariana_:[Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14114174/Nicolas.Camargo.Interview.Transcription.-.By.Mariana.Diaz.pdf)
+**_Mariana_**
+
+_Evidence_:[Nicolás Camargo Interview Transcription - By Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14114174/Nicolas.Camargo.Interview.Transcription.-.By.Mariana.Diaz.pdf)
+
+_Analysis_: [Nicolas Interview Analysis.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118861/Nicolas.Interview.Analysis.pdf)
+
 
 _Nicolas_: [Maria Jose Bautista Interview Transcript - By Nicolás Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14118275/Maria.Jose.Bautista.Interview.Transcript.-.By.Nicolas.Maldonado.pdf)
 
