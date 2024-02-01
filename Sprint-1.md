@@ -95,3 +95,9 @@ _Analysis_:
 _Interactive Map App_: [User Journey Map Interactive App]
 
 _Gastronomic offer_: [Felipes_Journey_Map_-_Gastronomic_Offer.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14132112/Felipes_Journey_Map_-_Gastronomic_Offer.pdf)
+
+### **Brainstorm**
+
+A meeting was made where we could all participate in the brainstorm using a mural, the process was documented here: 
+[Brainstorm Documentation.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14132167/Brainstorm.Documentation.pdf)
+
