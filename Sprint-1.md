@@ -92,6 +92,6 @@ _Analysis_:
 
 ### **User Journey Maps**
 
-_Interactive Map App_: [User Journey Map Interactive App](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/User_Journey_Map.pdf)
+_Interactive Map App_: [User Journey Map Interactive App]
 
 _Gastronomic offer_: [Felipes_Journey_Map_-_Gastronomic_Offer.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14132112/Felipes_Journey_Map_-_Gastronomic_Offer.pdf)
