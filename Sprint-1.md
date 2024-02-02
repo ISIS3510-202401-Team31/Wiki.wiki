@@ -94,7 +94,7 @@ _Analysis_:
 
 _Interactive Map App_: [User Journey Map Interactive App](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/User_Journey_Map.pdf)
 
-_Gastronomic offer_: [Felipes_Journey_Map_-_Gastronomic_Offer (1).pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14142142/Felipes_Journey_Map_-_Gastronomic_Offer.1.pdf)
+_Gastronomic offer_: [Felipes_Journey_Map_-_Gastronomic_Offer.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14142142/Felipes_Journey_Map_-_Gastronomic_Offer.1.pdf)
 
 ### **Brainstorm**
 
