@@ -21,7 +21,7 @@ Within this sprint we defined our team group and the platforms we wanted to use,
 
 For this Micro Sprint the objective was to "explore different methods and models for analyzing the context of a problem and describing potential solutions". For this, we chose 4 different problems to analyze:
 
-### **Problems:**
+### **Problems**
 
 1. Campus Interactive Map Application
 2. University Gastronomic Offer
@@ -96,8 +96,18 @@ _Interactive Map App_: [User Journey Map Interactive App](https://github.com/ISI
 
 _Gastronomic offer_: [Felipes_Journey_Map_-_Gastronomic_Offer.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14142142/Felipes_Journey_Map_-_Gastronomic_Offer.1.pdf)
 
+### **Interview Audio Summary**
+
+A brief audio summary about the interviews made.
+
 ### **Brainstorm**
 
 A meeting was made where we could all participate in the brainstorm using a mural, the process was documented here: 
 [Brainstorm Documentation.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14132167/Brainstorm.Documentation.pdf)
+
+### **Prototype**
+
+A wireframe was made in Figma as shown in the following link: https://www.figma.com/proto/oX5n9hRnwuMY4NZUXW8XCE/Prototype?type=design&node-id=1-4&t=EFSzfk9hXuJhXl0I-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4
+
+There is also a video explication about its functionality: 
 
