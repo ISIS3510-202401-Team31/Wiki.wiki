@@ -110,4 +110,4 @@ A meeting was made where we could all participate in the brainstorm using a mura
 A wireframe was made in Figma as shown in the following link: https://www.figma.com/proto/oX5n9hRnwuMY4NZUXW8XCE/Prototype?type=design&node-id=1-4&t=EFSzfk9hXuJhXl0I-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4
 
 There is also a video explication about its functionality: 
-
+https://drive.google.com/file/d/1IYXFbZWzRKQXlj8RlIlXwlVSx-MlsNK3/view?usp=sharing
