@@ -98,6 +98,7 @@ To get some insights, we did interviews and set up interview guidelines for each
 ### **Interview Audio Summary**
 
 A brief audio summary about the interviews made.
+[Audio Summary about Interviews](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ESJXDvOIz-5CvGBCCHObjHkBHtK6XT6HP4N56KnU-CqE1Q)
 
 ### **Brainstorm**
 
