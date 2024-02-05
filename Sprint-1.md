@@ -115,4 +115,4 @@ https://drive.google.com/file/d/1IYXFbZWzRKQXlj8RlIlXwlVSx-MlsNK3/view?usp=shari
 # **MS3**
 This week's purpose was to "start to define your app. Begin by putting all the insights that you have together, figuring out who are going to be your users and, at last, explicitly define what your app is going to be like."
 
-Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the ### Gastronomic Offer problem at campus, the process is documented here: 
+Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the _**Gastronomic Offer**_ problem at campus, the process is documented here: 
