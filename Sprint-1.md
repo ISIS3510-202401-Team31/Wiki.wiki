@@ -111,3 +111,8 @@ A wireframe was made in Figma about the chosen idea `Gastronomic Offer` as shown
 
 There is also a video explication about its functionality: 
 https://drive.google.com/file/d/1IYXFbZWzRKQXlj8RlIlXwlVSx-MlsNK3/view?usp=sharing
+
+# **MS3**
+This week's purpose was to "start to define your app. Begin by putting all the insights that you have together, figuring out who are going to be your users and, at last, explicitly define what your app is going to be like."
+
+Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the ### Gastronomic Offer problem at campus, the process is documented here: 
