@@ -128,3 +128,4 @@ After this process was made by all the team members, we had to do a decision pro
 Now, to understand better our potential users we created user empathy maps about the people we interviewed regarding the topic of the Gastronomic Offer App, all the files are linked down below.
 
 * [User Empathy Map - Nicolás Camargo.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14181129/User.Empathy.Map.-.Nicolas.Camargo.pdf)
+* [User Empathy Map - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Empathy_Map_Daniel_Garcia.pdf)
