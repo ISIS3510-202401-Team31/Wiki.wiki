@@ -115,7 +115,11 @@ https://drive.google.com/file/d/1IYXFbZWzRKQXlj8RlIlXwlVSx-MlsNK3/view?usp=shari
 # **MS3**
 This week's purpose was to "start to define your app. Begin by putting all the insights that you have together, figuring out who are going to be your users and, at last, explicitly define what your app is going to be like."
 
+### Solution Brainstorm Process
+
 Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the _**Gastronomic Offer**_ problem at campus, the process is documented here: 
+
+### Decision Process
 
 After this process was made by all the team members, we had to do a decision process to state clearly the solution that will be applied and the features within it, the documentation can be found here:
 
