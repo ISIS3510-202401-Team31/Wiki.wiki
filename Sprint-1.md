@@ -131,4 +131,5 @@ Now, to understand better our potential users we created user empathy maps about
 * [User Empathy Map - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Empathy_Map_Daniel_Garcia.pdf)
 * [User Empathy Map - Nicolás Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14187468/User.Empathy.Map.-.Nicolas.Maldonado.pdf)
 * [User Empathy Map - David Rincón.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14187491/User.Empathy.Map.pdf)
+* [User Empathy Map - Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14195310/User.Empathy.Map.-.Carlos.Pinto.pdf)
 
