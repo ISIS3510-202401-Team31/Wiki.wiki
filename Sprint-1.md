@@ -133,3 +133,8 @@ Now, to understand better our potential users we created user empathy maps about
 * [User Empathy Map - David Rincón.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14187491/User.Empathy.Map.pdf)
 * [User Empathy Map - Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14195310/User.Empathy.Map.-.Carlos.Pinto.pdf)
 
+### Personas
+
+To have a bigger picture of our potential users and classify them by groups we defined 3 different personas and made their profiles.
+
+* [Persona1- Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/2e2fb3a2-95a6-4029-a6a9-db53e34c79fe)
