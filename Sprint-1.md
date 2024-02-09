@@ -139,4 +139,5 @@ To have a bigger picture of our potential users and classify them by groups we d
 
 * [Persona1-Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67fec453-fb05-4726-807d-1734612728bf)
 * [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf)
+* [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf)
 
