@@ -117,7 +117,7 @@ This week's purpose was to "start to define your app. Begin by putting all the i
 
 ### Solution Brainstorm Process
 
-Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the _**Gastronomic Offer**_ problem at campus, the process is documented here: 
+Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the _**Gastronomic Offer**_ problem at campus, the process is documented here: [Solution Brainstorm Process.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14216204/Solution.Brainstorm.Process.pdf)
 
 ### Decision Process
 
@@ -137,7 +137,7 @@ Now, to understand better our potential users we created user empathy maps about
 
 To have a bigger picture of our potential users and classify them by groups we defined 3 different personas and made their profiles.
 
-* [Persona1-Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67fec453-fb05-4726-807d-1734612728bf) - Simon who eats at campus every day.
-* [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf) - Laura who eats at campus occasionally.
-* [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf) - Juan who always brings his lunch from home.
+* [Persona1-Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67fec453-fb05-4726-807d-1734612728bf) - **Simon** who eats at campus every day.
+* [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf) - **Laura** who eats at campus occasionally.
+* [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf) - **Juan** who always brings his lunch from home.
 
