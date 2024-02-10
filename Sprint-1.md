@@ -145,6 +145,8 @@ To have a bigger picture of our potential users and classify them by groups we d
 * [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf) - **Laura** who eats at campus occasionally.
 * [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf) - **Juan** who always brings his lunch from home.
 
+_Disclaimer: Persona Profiles were made by all team members._
+
 ### Solution description 
 
 UniFood seeks to solve the common campus dining problems by providing a user-friendly app that adjusts to the specific needs and desires of students. The categorized food options ensure efficient and quick browsing, eliminating the frustration of indecision. The ability to save favorite restaurants adds a personal touch, making it easy for users to find and enjoy their preferred spots without any issues.
