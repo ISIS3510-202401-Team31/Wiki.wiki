@@ -157,3 +157,24 @@ Moreover, the introduction of a points system adds a rewarding element, turning 
 
 In essence, UniFood is the all-in-one solution to enhance the campus dining experience, providing efficiency, personalization, community connection, and rewards. It's designed to make every aspect of dining on campus smoother and more enjoyable.
 
+# **MS4**
+
+This week's purpose was to "work on the analytics engine and define both functional and quality scenarios". To fulfill this objective we had to do several tasks to obtain a broader perspective of our app's reach.
+
+### App Statement - UniFood
+
+For this statement we focused on writing and describing thoroughly our problem and the proposed solution for it:
+
+Finding good restaurants at campus can be a real challenge for students. With limited time between classes and a limited amount of dining options, indecision often leads to long queues and a bad dining experience. Additionally, discovering new and good restaurants can be almost impossible, and the absence of a community voice in reviews makes decision-making even more frustrating. A significant amount of students that face this challenge, ultimately resort to bringing lunch from home or settling for the same places they are familiar with. This issue makes the dining experience feel like a burden and doesn't allow students to fully enjoy their time at campus.
+
+UniFood serves as the answer to campus dining complexities. The app aims to enhance the dining experience by offering a user-friendly solution. Through categorized food options, students can efficiently locate their desired meals, and the ability to save favorite restaurants ensures easy access to trusted choices. UniFood seeks community engagement by allowing users to share comments and ratings, transforming the scenario into a conversation between students and their shared experiences. Moreover, the introduction of a points system adds a rewarding aspect, encouraging students to explore the different restaurant options and motivate them to try new things. UniFood is designed to elevate the overall experience at campus.
+
+### Analytic Persona
+
+### PAS
+
+### Context Canvas
+
+### Business Questions
+
+### VD Map
