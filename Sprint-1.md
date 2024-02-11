@@ -179,7 +179,7 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 **_David_** : [PAS - David Rincón.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14230876/PAS.-.David.Rincon.pdf)
 
-**_Daniel_** : 
+**_Daniel_** : [PAS - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/PAS_Daniel_Garcia.pdf)
 
 **_Jesús_** : 
 
