@@ -173,7 +173,7 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 ### PAS
 
-**_Mariana_** : 
+**_Mariana_** : [PAS - Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14230891/PAS.-.Mariana.Diaz.pdf)
 
 **_Nicolás_** : 
 
