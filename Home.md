@@ -12,6 +12,7 @@ This is the Wiki for our Mobile App Development Course
 ## **Table of content**
 
 - [Contract](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Contract)
+- [App Report](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/App-Report)
 - [Sprint 1](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-1)
   * [MS1](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-1#ms1)
   * [MS2](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-1#ms2)
