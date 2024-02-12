@@ -187,7 +187,7 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Daniel_** : [PAS - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/PAS_Daniel_Garcia.pdf)
 
-**_Jesús_** : 
+**_Jesús_** : [PAS - Jesús Dávila.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/PAS%20-%20Jes%C3%BAs%20D%C3%A1vila.pdf)
 
 **_Carlos_** :  [PAS -- Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14234784/PAS.--.Carlos.Pinto.pdf)
 
