@@ -177,6 +177,8 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 ### PAS
 
+Problem-Alternatives-Solutions (PAS) statements offer a structured method for problem-solving. They begin by clearly defining the issue, followed by exploring alternative approaches to address it, and finally, selecting and presenting the most viable solution according to our statement. Since this method allows us a more systematic answer to the possible problem related, we decided to make 12 scenarios to identify possible solutions in our app.
+
 **_Mariana_** : [PAS - Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14230891/PAS.-.Mariana.Diaz.pdf)
 
 **_Nicolás_** : [PAS - Nicolas Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14233478/PAS.-.Nicolas.Maldonado.pdf)
