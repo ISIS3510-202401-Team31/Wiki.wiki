@@ -189,7 +189,8 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Jesús_** : 
 
-**_Carlos_** : 
+**_Carlos_** : [PAS - Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14234767/PAS.-.Carlos.Pinto.pdf)
+
 
 ### Context Canvas
 
