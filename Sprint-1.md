@@ -215,7 +215,13 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Type 3: New or deprecated/updated features_**
 
+- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
+
+- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Nicolas Maldonado)
+
 **_Type 4: Benefits from data_**
+
+- How can we leverage the data collected from user interaction to personalize the app experience and deliver targeted content or recommendations? (Nicolas Maldonado)
 
 **_Type *: Combinations from 1 or 2 types_**
 
