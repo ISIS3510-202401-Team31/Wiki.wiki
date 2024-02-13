@@ -209,9 +209,9 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Type 2: Direct User Experience Improvement_**
 
-- How can we streamline the ordering process to enhance user satisfaction and efficiency? (David Rincón)
+- Which ordering processes could be streamlined to enhance user satisfaction and efficiency? (David Rincón)
 
-- How can we optimize the app's interface and design to improve user engagement and accessibility? (David Rincón)
+- What strategies can be implemented to enhance user engagement and accessibility through the optimization of the app's interface and design? (David Rincón)
 
 **_Type 3: New or deprecated/updated features_**
 
