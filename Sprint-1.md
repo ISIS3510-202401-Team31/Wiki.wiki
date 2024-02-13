@@ -197,12 +197,23 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 ### Business Questions
 
+**_Type 1: App Telemetry_**
 
-| Question Type           | Question                                        |  Made by            |
-| ------------------------| ------------------------------------------------|---------------------|
-| Type 1: App Telemetry   | What are the main devices the app is being used in? Are they newer versions or older ones?     |  Mariana Díaz       |
-| Type 1: App Telemetry   | Are we accomplishing weekly our goal of 5ms of loading average time, or is it taking longer?   |  Mariana Díaz       |
-| Type 1: App Telemetry   | How many bugs are reported monthly by users?                                                   |  Mariana Díaz       |
-| Type 1: App Telemetry   | What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels?      |  Mariana Díaz       |
+- What are the main devices the app is being used in? Are they newer versions or older ones? (Mariana Díaz)
+
+- Are we accomplishing weekly our goal of 5ms of loading average time, or is it taking longer? (Mariana Díaz)
+
+- How many bugs are reported monthly by users? (Mariana Díaz)
+
+- What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? (Mariana Díaz)
+
+**_Type 2: Direct User Experience Improvement_**
+
+**_Type 3: New or deprecated/updated features_**
+
+**_Type 4: Benefits from data_**
+
+**_Type *: Combinations from 1 or 2 types_**
+
 
 ### VD Map
