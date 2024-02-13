@@ -219,7 +219,7 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Type *: Combinations from 1 or 2 types_**
 
-- - What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
+- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
 
 
 ### VD Map
