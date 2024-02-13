@@ -209,7 +209,7 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Type 2: Direct User Experience Improvement_**
 
-- Which ordering processes could be streamlined to enhance user satisfaction and efficiency? (David Rincón)
+- When using the app to find restaurants near campus, what specific steps could be simplified or made more user-friendly to ensure an easy and enjoyable experience in discovering dining options? (David Rincón)
 
 - What strategies can be implemented to enhance user engagement and accessibility through the optimization of the app's interface and design? (David Rincón)
 
