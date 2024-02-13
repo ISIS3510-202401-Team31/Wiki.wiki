@@ -211,8 +211,6 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How can we streamline the ordering process to enhance user satisfaction and efficiency? (David Rincón)
 
-- What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
-
 - How can we optimize the app's interface and design to improve user engagement and accessibility? (David Rincón)
 
 **_Type 3: New or deprecated/updated features_**
@@ -220,6 +218,8 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 **_Type 4: Benefits from data_**
 
 **_Type *: Combinations from 1 or 2 types_**
+
+- - What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
 
 
 ### VD Map
