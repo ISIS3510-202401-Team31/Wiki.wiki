@@ -217,6 +217,8 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How can we improve the onboarding process for new users to make the app more intuitive, thereby increasing user retention rates? (Nicolas Maldonado)
 
+- How far (in kilometers) are the user from the campus area? (Jesús Dávila)
+
 **_Type 3: New or deprecated/updated features_**
 
 - Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
@@ -232,11 +234,15 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
 
+- What are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
+
 
 **_Type *: Combinations from 1 or 2 types_**
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
 
 - Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
+
+- Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? 
 
 ### VD Map
