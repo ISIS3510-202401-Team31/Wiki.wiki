@@ -227,7 +227,6 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 **_Type 4: Benefits from data_**
 
-- How can we leverage the data collected from user interaction to personalize the app experience and deliver targeted content or recommendations? (Nicolas Maldonado)
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
 
