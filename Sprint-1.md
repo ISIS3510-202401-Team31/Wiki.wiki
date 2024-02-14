@@ -213,6 +213,8 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - What strategies can be implemented to enhance user engagement and accessibility through the optimization of the app's interface and design? (David Rincón)
 
+- Are there specific pain points or frustrations that users encounter frequently, and how can we address them to enhance the overall user experience? (Daniel Garcia)
+
 **_Type 3: New or deprecated/updated features_**
 
 - Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
@@ -229,7 +231,6 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
 
-- Are there opportunities to use our data to negotiate better deals or partnerships with vendors or suppliers? (Daniel Garcia)
 
 **_Type *: Combinations from 1 or 2 types_**
 
