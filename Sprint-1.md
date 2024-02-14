@@ -234,7 +234,7 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
 
-- What are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
+- How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
 
 
 **_Type *: Combinations from 1 or 2 types_**
