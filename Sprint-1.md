@@ -219,9 +219,17 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Nicolas Maldonado)
 
+- Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities? (Daniel Garcia)
+
+- How does the feature contribute to broader business objectives such as revenue growth, customer satisfaction, or market differentiation? (Daniel Garcia)
+
 **_Type 4: Benefits from data_**
 
 - How can we leverage the data collected from user interaction to personalize the app experience and deliver targeted content or recommendations? (Nicolas Maldonado)
+
+- How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
+
+- Are there opportunities to use our data to negotiate better deals or partnerships with vendors or suppliers? (Daniel Garcia)
 
 **_Type *: Combinations from 1 or 2 types_**
 
