@@ -235,5 +235,6 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
 
+- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
 
 ### VD Map
