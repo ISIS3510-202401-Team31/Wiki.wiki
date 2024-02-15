@@ -236,6 +236,10 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
 
+- How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto)
+
+-What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
+Average users paying an additional fee for faster delivery services or exclusive benefits?
 
 **_Type *: Combinations from 1 or 2 types_**
 
@@ -244,5 +248,8 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 - Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
 
 - Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
+
+- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto)
+
 
 ### VD Map
