@@ -201,9 +201,7 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 
 - What are the main devices the app is being used in? Are they newer versions or older ones? (Mariana Díaz)
 
-- Are we accomplishing weekly our goal of 5ms of loading average time, or is it taking longer? (Mariana Díaz)
-
-- How many bugs are reported monthly by users? (Mariana Díaz)
+- What are the pieces of code where the app usually crashes? (Mariana Díaz)
 
 - What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? (Mariana Díaz)
 
