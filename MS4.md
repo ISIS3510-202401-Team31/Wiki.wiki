@@ -60,8 +60,6 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? (Daniel Garcia) **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance
 
-- How can we improve the onboarding process for new users to make the app more intuitive, thereby increasing user retention rates? (Nicolas Maldonado)
-
 - How far (in kilometers) are the user from the campus area? (Jesús Dávila)
 
 ## **_Type 3: New or deprecated/updated features_**
@@ -90,7 +88,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? WHY: Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. (David Rincón)
 
-- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
+- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information (Nicolas Maldonado) 
+
+- Type 2/4/* How expensive are the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. (Nicolas Maldonado)
 
 - Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
 
