@@ -1,0 +1,94 @@
+This week's purpose was to "work on the analytics engine and define both functional and quality scenarios". To fulfill this objective we had to do several tasks to obtain a broader perspective of our app's reach.
+
+### App Statement - UniFood
+
+For this statement we focused on writing and describing thoroughly our problem and the proposed solution for it:
+
+**Problem statement**
+
+Finding good restaurants at campus can be a real challenge for students. With limited time between classes and a limited amount of dining options, indecision often leads to long queues and a bad dining experience. Additionally, discovering new and good restaurants can be almost impossible, and the absence of a community voice in reviews makes decision-making even more frustrating. A significant amount of students that face this challenge, ultimately resort to bringing lunch from home or settling for the same places they are familiar with. This issue makes the dining experience feel like a burden and doesn't allow students to fully enjoy their time at campus.
+
+**Solution statement**
+
+UniFood serves as the answer to campus dining complexities. The app aims to enhance the dining experience by offering a user-friendly solution. Through categorized food options, students can efficiently locate their desired meals, and the ability to save favorite restaurants ensures easy access to trusted choices. UniFood seeks community engagement by allowing users to share comments and ratings, transforming the scenario into a conversation between students and their shared experiences. Moreover, the introduction of a points system adds a rewarding aspect, encouraging students to explore the different restaurant options and motivate them to try new things. UniFood is designed to elevate the overall experience at campus.
+
+### Analytic Persona
+
+[Persona 4 - Emma](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/08af9a27-f770-40e4-b7a1-f4dadd024f18) - **Laura** : A developer for the app
+
+### PAS
+
+Problem-Alternatives-Solutions (PAS) statements offer a structured method for problem-solving. They begin by clearly defining the issue, followed by exploring alternative approaches to address it, and finally, selecting and presenting the most viable solution according to our statement. Since this method allows us a more systematic answer to the possible problem related, we decided to make 12 scenarios to identify possible solutions in our app.
+
+**_Mariana_** : [PAS - Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14230891/PAS.-.Mariana.Diaz.pdf)
+
+**_Nicolás_** : [PAS - Nicolas Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14233478/PAS.-.Nicolas.Maldonado.pdf)
+
+**_David_** : [PAS - David Rincón.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14230876/PAS.-.David.Rincon.pdf)
+
+**_Daniel_** : [PAS - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/PAS_Daniel_Garcia.pdf)
+
+**_Jesús_** : [PAS - Jesús Dávila.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/PAS%20-%20Jes%C3%BAs%20D%C3%A1vila.pdf)
+
+**_Carlos_** :  [PAS -- Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14234784/PAS.--.Carlos.Pinto.pdf)
+
+
+
+### Context Canvas
+
+### Business Questions
+
+**_Type 1: App Telemetry_**
+
+- What are the main devices the app is being used in? Are they newer versions or older ones? (Mariana Díaz)
+
+- What are the pieces of code where the app usually crashes? (Mariana Díaz)
+
+- What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? (Mariana Díaz)
+
+**_Type 2: Direct User Experience Improvement_**
+
+- When using the app to find restaurants near campus, what specific steps could be simplified or made more user-friendly to ensure an easy and enjoyable experience in discovering dining options? (David Rincón)
+
+- What strategies can be implemented to enhance user engagement and accessibility through the optimization of the app's interface and design? (David Rincón)
+
+- Are there specific pain points or frustrations that users encounter frequently, and how can we address them to enhance the overall user experience? (Daniel Garcia)
+
+- How can we improve the onboarding process for new users to make the app more intuitive, thereby increasing user retention rates? (Nicolas Maldonado)
+
+- How far (in kilometers) are the user from the campus area? (Jesús Dávila)
+
+**_Type 3: New or deprecated/updated features_**
+
+- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
+
+- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Nicolas Maldonado)
+
+- Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities? (Daniel Garcia)
+
+- How does the feature contribute to broader business objectives such as revenue growth, customer satisfaction, or market differentiation? (Daniel Garcia)
+
+**_Type 4: Benefits from data_**
+
+
+- How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
+
+- How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
+
+- How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto)
+
+-What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
+Average users paying an additional fee for faster delivery services or exclusive benefits?
+
+**_Type *: Combinations from 1 or 2 types_**
+
+- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
+
+- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
+
+- Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
+
+- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto)
+
+
+### VD Map
