@@ -90,7 +90,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information (Nicolas Maldonado) 
 
-- Type 2/4/* How expensive are the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. (Nicolas Maldonado)
+- Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. (Nicolas Maldonado)
 
 - Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
 
