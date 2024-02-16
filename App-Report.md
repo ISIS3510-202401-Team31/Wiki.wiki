@@ -4,3 +4,9 @@ App Reports offer invaluable insights into mobile app performance, user behavior
 | ----------- | ----------- |
 | Flutter     | Lichess     |
 | Kotlin      |             |
+
+# App Report - Part 1
+
+## Flutter
+
+[App Report - Sprint 1 - Flutter.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14313003/App.Report.-.Sprint.1.-.Flutter.pdf)
