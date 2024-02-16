@@ -45,11 +45,12 @@ A Context Canvas is vital in project development, offering a view of key element
 
 ## **_Type 1: App Telemetry_**
 
-- What are the main devices the app is being used in? Are they newer versions or older ones? (Mariana Díaz)
+- What are the main devices the app is being used in? Are they newer versions or older ones? WHY: This question allows us to understand the main devices and versions our app is being used in, in that way, we could attend the problem of fragmentation and make a better experience to users solving bugs and having version control (Mariana Díaz)
 
-- What are the pieces of code where the app usually crashes? (Mariana Díaz)
+- What are the pieces of code where the app usually crashes? WHY: By analyzing specific files and identifying where our app is having difficulties, we could enhance the product we are developing. (Mariana Díaz)
 
-- What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? (Mariana Díaz)
+- What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? 
+ WHY: We can observe the behavior of our app and if it's performance is in a good level for user experience so we don't consume a lot of memory and it can be a fast and good application. (Mariana Díaz)
 
 ## **_Type 2: Direct User Experience Improvement_**
 
