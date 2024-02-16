@@ -58,7 +58,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the user´s favorite plates of the restaurants visited? **WHY**: User could see in the screen the plates he/she likes the most depending on the quantity bought. _(David Rincón)_
 
-- Are there specific pain points or frustrations that users encounter frequently, and how can we address them to enhance the overall user experience? (Daniel Garcia)
+- Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? (Daniel Garcia)
 
 - How can we improve the onboarding process for new users to make the app more intuitive, thereby increasing user retention rates? (Nicolas Maldonado)
 
