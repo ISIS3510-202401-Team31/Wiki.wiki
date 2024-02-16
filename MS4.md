@@ -82,7 +82,8 @@ A Context Canvas is vital in project development, offering a view of key element
 - How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto)
 
 -What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
-Average users paying an additional fee for faster delivery services or exclusive benefits?
+
+- Average users paying an additional fee for faster delivery services or exclusive benefits? (Carlos Pinto)
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
