@@ -64,9 +64,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 ## **_Type 3: New or deprecated/updated features_**
 
-- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
+- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? **WHY**: In case of there being functionalities not being used by the majority of users, these could be replaced or deleted, enhancing customer experience. (Nicolas Maldonado)
 
-- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Nicolas Maldonado)
+- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation?  **WHY**: If we can determine which are the key features or functionalities, we could give more importance to the development of these. (Nicolas Maldonado)
 
 - Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
 
