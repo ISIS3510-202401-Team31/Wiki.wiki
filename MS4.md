@@ -14,6 +14,8 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 ### Analytic Persona
 
+An analytics persona is crucial because it combines technical expertise with a deep understanding of business goals. It empowers individuals to derive actionable insights from complex datasets, allowing an informed decision-making and driving organizational success. 
+
 [Persona 4 - Emma](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/08af9a27-f770-40e4-b7a1-f4dadd024f18) - **Emma** : A developer for the app
 
 ### PAS
@@ -33,8 +35,11 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 **_Carlos_** :  [PAS -- Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14234784/PAS.--.Carlos.Pinto.pdf)
 
 
-
 ### Context Canvas
+
+A Context Canvas is vital in project development, offering a view of key elements like stakeholders, issues, and solutions. By condensing crucial information onto a single canvas, it facilitates team alignment and informed decision-making, optimizing the path to project success. 
+
+[Context Canvas.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14313055/Context.Canvas.pdf)
 
 ### Business Questions
 
