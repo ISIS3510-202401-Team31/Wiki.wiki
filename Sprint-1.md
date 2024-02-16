@@ -175,7 +175,7 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 ### Analytic Persona
 
-![Persona 4 - Emma](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/08af9a27-f770-40e4-b7a1-f4dadd024f18) - **Laura** : A developer for the app
+[Persona 4 - Emma](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/08af9a27-f770-40e4-b7a1-f4dadd024f18) - **Laura** : A developer for the app
 
 ### PAS
 
