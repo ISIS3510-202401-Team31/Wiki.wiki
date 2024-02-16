@@ -3,7 +3,7 @@ App Reports offer invaluable insights into mobile app performance, user behavior
 | Platform    | Application |
 | ----------- | ----------- |
 | Flutter     | Lichess     |
-| Kotlin      |             |
+| Kotlin      | Simplenote  |
 
 # App Report - Part 1
 
