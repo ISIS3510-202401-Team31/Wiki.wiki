@@ -53,9 +53,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 ## **_Type 2: Direct User Experience Improvement_**
 
-- When using the app to find restaurants near campus, what specific steps could be simplified or made more user-friendly to ensure an easy and enjoyable experience in discovering dining options? (David Rincón)
+- What are the most visited restaurants of the ones suggested by the app that users visit? WHY: Users could see in their screen the most visited restaurants by students. (David Rincón)
 
-- What strategies can be implemented to enhance user engagement and accessibility through the optimization of the app's interface and design? (David Rincón)
+- What are the user´s favorite plates of the restaurants visited? WHY: User could see in the screen the plates he/she likes the most depending on the quantity bought. (David Rincón)
 
 - Are there specific pain points or frustrations that users encounter frequently, and how can we address them to enhance the overall user experience? (Daniel Garcia)
 
