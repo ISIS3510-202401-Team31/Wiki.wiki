@@ -58,7 +58,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the user´s favorite plates of the restaurants visited? **WHY**: User could see in the screen the plates he/she likes the most depending on the quantity bought. _(David Rincón)_
 
-- Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? (Daniel Garcia) **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance
+- Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. _(Daniel Garcia)_
 
 - How far (in kilometers) are the user from the campus area? (Jesús Dávila)
 
@@ -68,13 +68,13 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation? (Nicolas Maldonado)
 
-- Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities? (Daniel Garcia) **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature.
+- Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
 
-- How does the feature contribute to broader business objectives such as revenue growth, customer satisfaction, or market differentiation? (Daniel Garcia) **WHY**: The question encourages a holistic perspective, prompting consideration of how the feature's implementation can drive tangible benefits for the business.
+- How does the feature contribute to broader business objectives such as revenue growth, customer satisfaction, or market differentiation? **WHY**: The question encourages a holistic perspective, prompting consideration of how the feature's implementation can drive tangible benefits for the business._(Daniel Garcia)_
 
 ## **_Type 4: Benefits from data_**
 
-- How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia) **WHY**: This question explores leveraging the organization's data assets to forge mutually beneficial partnerships with other businesses.
+- How can we use our data to attract partnerships with other businesses that could benefit from our insights? **WHY**: This question explores leveraging the organization's data assets to forge mutually beneficial partnerships with other businesses._(Daniel Garcia)_
 
 - How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
 
