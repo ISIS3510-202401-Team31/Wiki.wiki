@@ -82,13 +82,13 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto)
 
--What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
+- What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
 
 - Average users paying an additional fee for faster delivery services or exclusive benefits? (Carlos Pinto)
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
-- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
+- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? WHY: Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. (David Rincón)
 
 - Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? (Nicolas Maldonado)
 
