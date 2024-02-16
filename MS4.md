@@ -1,24 +1,24 @@
 This week's purpose was to "work on the analytics engine and define both functional and quality scenarios". To fulfill this objective we had to do several tasks to obtain a broader perspective of our app's reach.
 
-### App Statement - UniFood
+# App Statement - UniFood
 
 For this statement we focused on writing and describing thoroughly our problem and the proposed solution for it:
 
-**Problem statement**
+## **Problem statement**
 
 Finding good restaurants at campus can be a real challenge for students. With limited time between classes and a limited amount of dining options, indecision often leads to long queues and a bad dining experience. Additionally, discovering new and good restaurants can be almost impossible, and the absence of a community voice in reviews makes decision-making even more frustrating. A significant amount of students that face this challenge, ultimately resort to bringing lunch from home or settling for the same places they are familiar with. This issue makes the dining experience feel like a burden and doesn't allow students to fully enjoy their time at campus.
 
-**Solution statement**
+## **Solution statement**
 
 UniFood serves as the answer to campus dining complexities. The app aims to enhance the dining experience by offering a user-friendly solution. Through categorized food options, students can efficiently locate their desired meals, and the ability to save favorite restaurants ensures easy access to trusted choices. UniFood seeks community engagement by allowing users to share comments and ratings, transforming the scenario into a conversation between students and their shared experiences. Moreover, the introduction of a points system adds a rewarding aspect, encouraging students to explore the different restaurant options and motivate them to try new things. UniFood is designed to elevate the overall experience at campus.
 
-### Analytic Persona
+# Analytics Persona
 
 An analytics persona is crucial because it combines technical expertise with a deep understanding of business goals. It empowers individuals to derive actionable insights from complex datasets, allowing an informed decision-making and driving organizational success. 
 
 [Persona 4 - Emma](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/08af9a27-f770-40e4-b7a1-f4dadd024f18) - **Emma** : A developer for the app
 
-### PAS
+# PAS
 
 Problem-Alternatives-Solutions (PAS) statements offer a structured method for problem-solving. They begin by clearly defining the issue, followed by exploring alternative approaches to address it, and finally, selecting and presenting the most viable solution according to our statement. Since this method allows us a more systematic answer to the possible problem related, we decided to make 12 scenarios to identify possible solutions in our app.
 
@@ -35,15 +35,15 @@ Problem-Alternatives-Solutions (PAS) statements offer a structured method for pr
 **_Carlos_** :  [PAS -- Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14234784/PAS.--.Carlos.Pinto.pdf)
 
 
-### Context Canvas
+# Context Canvas
 
 A Context Canvas is vital in project development, offering a view of key elements like stakeholders, issues, and solutions. By condensing crucial information onto a single canvas, it facilitates team alignment and informed decision-making, optimizing the path to project success. 
 
 [Context Canvas.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14313055/Context.Canvas.pdf)
 
-### Business Questions
+# Business Questions
 
-**_Type 1: App Telemetry_**
+## **_Type 1: App Telemetry_**
 
 - What are the main devices the app is being used in? Are they newer versions or older ones? (Mariana Díaz)
 
@@ -51,7 +51,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What is the current memory usage pattern of the app across different devices, and how does it vary based on user interactions and engagement levels? (Mariana Díaz)
 
-**_Type 2: Direct User Experience Improvement_**
+## **_Type 2: Direct User Experience Improvement_**
 
 - When using the app to find restaurants near campus, what specific steps could be simplified or made more user-friendly to ensure an easy and enjoyable experience in discovering dining options? (David Rincón)
 
@@ -63,7 +63,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How far (in kilometers) are the user from the campus area? (Jesús Dávila)
 
-**_Type 3: New or deprecated/updated features_**
+## **_Type 3: New or deprecated/updated features_**
 
 - Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? (Nicolas Maldonado)
 
@@ -73,8 +73,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How does the feature contribute to broader business objectives such as revenue growth, customer satisfaction, or market differentiation? (Daniel Garcia)
 
-**_Type 4: Benefits from data_**
-
+## **_Type 4: Benefits from data_**
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? (Daniel Garcia)
 
@@ -85,7 +84,7 @@ A Context Canvas is vital in project development, offering a view of key element
 -What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
 Average users paying an additional fee for faster delivery services or exclusive benefits?
 
-**_Type *: Combinations from 1 or 2 types_**
+## **_Type *: Combinations from 1 or 2 types_**
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? (David Rincón)
 
@@ -96,4 +95,4 @@ Average users paying an additional fee for faster delivery services or exclusive
 - Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto)
 
 
-### VD Map
+# VD Map
