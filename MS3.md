@@ -1,18 +1,18 @@
 This week's purpose was to "start to define your app. Begin by putting all the insights that you have together, figuring out who are going to be your users and, at last, explicitly define what your app is going to be like."
 
-### Solution Brainstorm Process
+# Solution Brainstorm Process
 
 Tu fulfill this purpose we started by making a brainstorm process about the solution we wanted to make about the _**Gastronomic Offer**_ problem at campus. During our brainstorming session for the UniFood app, we identified key features to optimize the user experience, using the "yes... and" technique to embrace a wide range of ideas. We focused on personalizing user preferences, providing a comprehensive view of restaurants, enabling GPS-based location for efficient ordering, and implementing a user points system for discounts and personalized marketing. These features are designed to create an app that targets individual preferences, enhances accessibility to campus dining options, and offers meaningful benefits to users.
 
 The process was made in a mural and is documented here: [Solution Brainstorm Process.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14216204/Solution.Brainstorm.Process.pdf)
 
-### Decision Process
+# Decision Process
 
 Following our brainstorming session, we engaged in a thoughtful decision-making process employing the four key techniques. From all the ideas we generated, we strategically selected features that align seamlessly with UniFood's vision. Users should be able to enjoy a good experience with categorized food options, the ability to save favorite restaurants, and personalized profiles reflecting individual preferences. Additionally, they will be able to read and leave comments about restaurants, creating a sense of community.. The introduction of a points system adds a rewarding element, allowing clients to accumulate points for discounts, enhancing user engagement and satisfaction. 
 
 The decision process was also made with a mural and is documented here: [Decision process.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14227241/Decision.process.pdf)
 
-### Empathy Maps
+# Empathy Maps
 
 Now, to understand better our potential users we created user empathy maps about the people we interviewed regarding the topic of the Gastronomic Offer App, all the files are linked down below.
 
@@ -22,7 +22,7 @@ Now, to understand better our potential users we created user empathy maps about
 * [User Empathy Map - David Rincón.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14187491/User.Empathy.Map.pdf)
 * [User Empathy Map - Carlos Pinto.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14195310/User.Empathy.Map.-.Carlos.Pinto.pdf)
 
-### Personas
+# Personas
 
 To have a bigger picture of our potential users and classify them by groups we defined 3 different personas and made their profiles.
 
@@ -32,7 +32,7 @@ To have a bigger picture of our potential users and classify them by groups we d
 
 _Disclaimer: Persona Profiles were made by all team members._
 
-### Solution description 
+# Solution description 
 
 UniFood seeks to solve the common campus dining problems by providing a user-friendly app that adjusts to the specific needs and desires of students. The categorized food options ensure efficient and quick browsing, eliminating the frustration of indecision. The ability to save favorite restaurants adds a personal touch, making it easy for users to find and enjoy their preferred spots without any issues.
 
