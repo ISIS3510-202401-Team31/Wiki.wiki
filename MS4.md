@@ -80,7 +80,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto) WHY: WHY: This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions.
 
-- - What is the proportion of users who have used the pre-order feature in UniFood in the last quarter? (Carlos Pinto) WHY: This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery.
+- What is the proportion of users who have used the pre-order feature in UniFood in the last quarter? (Carlos Pinto) WHY: This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery.
 
 - What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? (Carlos Pinto) WHY: This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services.
 
