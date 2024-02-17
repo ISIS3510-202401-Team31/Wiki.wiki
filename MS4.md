@@ -98,3 +98,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 
 # VD Map
+
+A Value Delivery (VD) Map is indispensable for project success, providing a streamlined view of value creation, key activities, and stakeholders. By mapping out these elements, it enhances team coordination and ensures a focused approach to delivering value throughout the project lifecycle. 
+
+[VD-Map](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/ff7c1511-4e09-4008-bef0-d101eb46c58b)
