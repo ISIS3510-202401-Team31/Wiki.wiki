@@ -82,19 +82,19 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What is the proportion of users who have used the pre-order feature in UniFood in the last quarter?  **WHY:** This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery. _(Carlos Pinto)_
 
-- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? ** WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. (Carlos Pinto)
+- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? **WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. (Carlos Pinto)
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
-- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? WHY: Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. _(David Rincón)_
+- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? **WHY:** Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. _(David Rincón)_
 
 - Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information _(Nicolas Maldonado) _
 
 - Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. _(Nicolas Maldonado)_
 
-- Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY: **: _(Jesús Dávila)_
+- Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY:**: _(Jesús Dávila)_
 
-- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? ** WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
+- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? **WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
 
 
 # VD Map
