@@ -60,7 +60,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. _(Daniel Garcia)_
 
-- How far (in kilometers) is the user from the campus area? **WHY:**  _(Jesús Dávila)_
+- How far (in kilometers) is the user from the campus area? **WHY:** When the user enters or leaves the campus area a notification in the app could notify this and show the common food options outside universitary areas, also, it could warn the user about the possible risks of leaving the campus area_(Jesús Dávila)_
 
 ## **_Type 3: New or deprecated/updated features_**
 
@@ -76,7 +76,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? **WHY**: This question explores leveraging the organization's data assets to forge mutually beneficial partnerships with other businesses._(Daniel Garcia)_
 
-- How much is the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? **WHY:** _(Jesús Dávila)_
+- How much is the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? **WHY:** The information about the money that the users have each day of the week could help restaurant owners to adjust the prices of the food to make a hook to users with a lot of money an users with less money _(Jesús Dávila)_
 
 - How many users use the offers and discounts from local restaurants promoted through the UniFood application? **WHY:** This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions. _(Carlos Pinto) _
 
@@ -92,7 +92,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. _(Nicolas Maldonado)_
 
-- Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY:**: _(Jesús Dávila)_
+- Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY:** Showing empty spaces in restaurants is a feature that requires a lot of processing by the analysis engine, so it is necessary to evaluate whether this feature encourages the use of food delivery when the restaurant is full, or if, on the contrary, The information is not adequate and users go to the site finding that the site is full and the application said that it, or even they do not go to the site and there were places available. Additionally, information about the use of the food deliveries can help to the restaurant owners to decide whether to put more effort into increasing restaurant capacity or increasing home delivery facilities. _(Jesús Dávila)_
 
 - Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? **WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
 
