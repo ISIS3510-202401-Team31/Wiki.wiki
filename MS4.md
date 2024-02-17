@@ -78,11 +78,11 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
 
-- How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto)
+- How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto) WHY: WHY: This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions.
 
-- What is the proportion of users who have used the pre-order feature on UniFood in the last quarter?( Carlos Pinto)
+- - What is the proportion of users who have used the pre-order feature in UniFood in the last quarter? (Carlos Pinto) WHY: This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery.
 
-- Average users paying an additional fee for faster delivery services or exclusive benefits? (Carlos Pinto)
+- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? (Carlos Pinto) WHY: This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services.
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
@@ -94,7 +94,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
 
-- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto)
+- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto) WHY: This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business.
 
 
 # VD Map
