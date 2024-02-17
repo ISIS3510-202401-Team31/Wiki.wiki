@@ -60,13 +60,13 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. _(Daniel Garcia)_
 
-- How far (in kilometers) are the user from the campus area? (Jesús Dávila)
+- How far (in kilometers) is the user from the campus area? **WHY:**  _(Jesús Dávila)_
 
 ## **_Type 3: New or deprecated/updated features_**
 
-- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? **WHY**: In case of there being functionalities not being used by the majority of users, these could be replaced or deleted, enhancing customer experience. (Nicolas Maldonado)
+- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? **WHY**: In case of there being functionalities not being used by the majority of users, these could be replaced or deleted, enhancing customer experience._ (Nicolas Maldonado)_
 
-- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation?  **WHY**: If we can determine which are the key features or functionalities, we could give more importance to the development of these. (Nicolas Maldonado)
+- What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation?  **WHY**: If we can determine which are the key features or functionalities, we could give more importance to the development of these. _(Nicolas Maldonado)_
 
 - Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
 
@@ -76,25 +76,25 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? **WHY**: This question explores leveraging the organization's data assets to forge mutually beneficial partnerships with other businesses._(Daniel Garcia)_
 
-- How much are the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? (Jesús Dávila)
+- How much is the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? **WHY:** _(Jesús Dávila)_
 
-- How many users use the offers and discounts from local restaurants promoted through the UniFood application? (Carlos Pinto) WHY: WHY: This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions.
+- How many users use the offers and discounts from local restaurants promoted through the UniFood application? **WHY:** This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions. _(Carlos Pinto) _
 
-- What is the proportion of users who have used the pre-order feature in UniFood in the last quarter? (Carlos Pinto) WHY: This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery.
+- What is the proportion of users who have used the pre-order feature in UniFood in the last quarter?  **WHY:** This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery. _(Carlos Pinto)_
 
-- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? (Carlos Pinto) WHY: This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services.
+- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? ** WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. (Carlos Pinto)
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
-- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? WHY: Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. (David Rincón)
+- Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? WHY: Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. _(David Rincón)_
 
-- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information (Nicolas Maldonado) 
+- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information _(Nicolas Maldonado) _
 
-- Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. (Nicolas Maldonado)
+- Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. _(Nicolas Maldonado)_
 
-- Type 3/4/*: When the restaurants are showed as full of capacity it recieve more delivery requests than when it are not full of capacity? (Jesús Dávila)
+- Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY: **: _(Jesús Dávila)_
 
-- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? (Carlos Pinto) WHY: This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business.
+- Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? ** WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
 
 
 # VD Map
