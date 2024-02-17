@@ -60,11 +60,11 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Are there any menu items that receive consistently negative feedback or have low sales? How can we refine or remove these items to improve customer satisfaction and optimize the menu for better sales performance? **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. _(Daniel Garcia)_
 
-- How far (in kilometers) is the user from the campus area? **WHY:** When the user enters or leaves the campus area a notification in the app could notify this and show the common food options outside universitary areas, also, it could warn the user about the possible risks of leaving the campus area_(Jesús Dávila)_
+- How far (in kilometers) is the user from the campus area? **WHY:** When the user enters or leaves the campus area a notification in the app could notify this and show the common food options outside universitary areas, also, it could warn the user about the possible risks of leaving the campus area. _(Jesús Dávila)_
 
 ## **_Type 3: New or deprecated/updated features_**
 
-- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? **WHY**: In case of there being functionalities not being used by the majority of users, these could be replaced or deleted, enhancing customer experience._ (Nicolas Maldonado)_
+- Are there any deprecated features or functionalities in the app that are no longer being used by the majority of users? and how can we phase them out without disrupting the user experience? **WHY**: In case of there being functionalities not being used by the majority of users, these could be replaced or deleted, enhancing customer experience. _(Nicolas Maldonado)_
 
 - What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation?  **WHY**: If we can determine which are the key features or functionalities, we could give more importance to the development of these. _(Nicolas Maldonado)_
 
@@ -76,19 +76,19 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How can we use our data to attract partnerships with other businesses that could benefit from our insights? **WHY**: This question explores leveraging the organization's data assets to forge mutually beneficial partnerships with other businesses._(Daniel Garcia)_
 
-- How much is the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? **WHY:** The information about the money that the users have each day of the week could help restaurant owners to adjust the prices of the food to make a hook to users with a lot of money an users with less money _(Jesús Dávila)_
+- How much is the money spend each day of the week by the university students in the lunch hour (from 12:00 pm to 2:00 pm)? **WHY:** The information about the money that the users have each day of the week could help restaurant owners to adjust the prices of the food to make a hook to users with a lot of money an users with less money. _(Jesús Dávila)_
 
-- How many users use the offers and discounts from local restaurants promoted through the UniFood application? **WHY:** This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions. _(Carlos Pinto) _
+- How many users use the offers and discounts from local restaurants promoted through the UniFood application? **WHY:** This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions. _(Carlos Pinto)_
 
 - What is the proportion of users who have used the pre-order feature in UniFood in the last quarter?  **WHY:** This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery. _(Carlos Pinto)_
 
-- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? **WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. (Carlos Pinto)
+- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? **WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. _(Carlos Pinto)_
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? **WHY:** Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. _(David Rincón)_
 
-- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information _(Nicolas Maldonado) _
+- Type 1/3/*: How many user-reported bugs do we receive on a monthly basis, and how are they affecting user perception of the new features implemented in the latest app update? **WHY**: Type 1 since the reported bugs are app telemetry, type 3 since we could update features based on that information _(Nicolas Maldonado)_
 
 - Type 2/4/* What´s the average price of the places the user frequents on a daily basis? **WHY**: Users could be recommended other restaurants which share the budget they frequent on a daily basis, type 2 since their experience would improve, type 4 since given information would make user's use the app more. _(Nicolas Maldonado)_
 
