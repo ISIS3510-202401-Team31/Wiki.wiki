@@ -10,7 +10,11 @@ UniFood serves as the answer to campus dining complexities. The app aims to enha
 
 # **Revenue model**
 
+UniFood introduces an innovative revenue model designed to benefit both restaurants and users. **For restaurants**, a subscription service is offered with two tiers: the first provides inclusion in the app for a nominal fee, ensuring visibility to a wide user base; the second tier not only includes app presence but also offers valuable analytics on restaurant performance within the app. This empowers restaurants to make data-driven decisions and optimize their offerings. **On the user side**, a subscription model offers additional perks, including exclusive discounts, early access to new features, and special promotions, enhancing the overall dining experience. UniFood's approach ensures a mutually beneficial relationship, where restaurants gain exposure and insights, while users enjoy a more personalized, rewarding, and convenient campus dining journey.
+
 # **Value proposition**
+
+UniFood is the all-in-one campus dining app, offering a seamless and diverse food exploration experience. With a vast array of dining options, personalized recommendations, and exclusive rewards, UniFood simplifies campus dining, saving time for students while fostering a good community where they can share, discover, and savor the best of local culinary delights.
 
 # Analytics Persona
 
