@@ -16,7 +16,17 @@ UniFood introduces an innovative revenue model designed to benefit both restaura
 
 UniFood is the all-in-one campus dining app, offering a seamless and diverse food exploration experience. With a vast array of dining options, personalized recommendations, and exclusive rewards, UniFood simplifies campus dining, saving time for students while fostering a good community where they can share, discover, and savor the best of local culinary delights.
 
-# Analytics Persona
+# Personas 
+
+## Prospective Personas
+
+Prospective personas display user insights, guiding product development to align with genuine user needs, ensuring a user-centric approach and heightened project success. They serve as a compass for crafting solutions that resonate with the intended audience.
+
+* [Persona1-Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67fec453-fb05-4726-807d-1734612728bf) - **Simon** who eats at campus every day.
+* [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf) - **Laura** who eats at campus occasionally.
+* [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf) - **Juan** who always brings his lunch from home.
+
+## Analytics Persona
 
 An analytics persona is crucial because it combines technical expertise with a deep understanding of business goals. It empowers individuals to derive actionable insights from complex datasets, allowing an informed decision-making and driving organizational success. 
 
@@ -99,3 +109,9 @@ A Context Canvas is vital in project development, offering a view of key element
 - Type 3/4/*: When the restaurants are showed as full of capacity, do they receive more delivery requests than when they have more availability? **WHY:** Showing empty spaces in restaurants is a feature that requires a lot of processing by the analysis engine, so it is necessary to evaluate whether this feature encourages the use of food delivery when the restaurant is full, or if, on the contrary, The information is not adequate and users go to the site finding that the site is full and the application said that it, or even they do not go to the site and there were places available. Additionally, information about the use of the food deliveries can help to the restaurant owners to decide whether to put more effort into increasing restaurant capacity or increasing home delivery facilities. _(Jesús Dávila)_
 
 - Type 2/4/*: How many users have expressed dissatisfaction with the user interface in the feedback surveys and the app's premium features? **WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
+
+# Functional Scenarios
+
+1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus.
+
+2. Laura, a psicology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating.
