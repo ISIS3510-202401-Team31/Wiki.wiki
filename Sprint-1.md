@@ -118,3 +118,19 @@ A Context Canvas is vital in project development, offering a view of key element
 
 # Quality Scenarios
 
+| Type               | Description   |
+| -------------------| ------------- |
+| Scenario name      |  Luminosity changes |
+| Quality Attributes |  Accessibility, usability, resilience |
+| App status and context | UniFood is operational, and Simon is logged settings his preferences. |
+| Changes in the context | Simon enters a room with low luminosity |
+| System reaction | UniFood automatically adjusts its display settings, ensuring readability and efficient navigation for Simon even in low-luminosity conditions |
+
+
+| Type               | Description   |
+| -------------------| ------------- |
+| Scenario name      |  Memory constraints |
+| Quality Attributes |  Performance, availability, reliability |
+| App status and context | Laura is looking all the available restaurants in the app, so the app is loading a lot of information |
+| Changes in the context | The phone starts to heat due to the big amount of information and other apps running in the background |
+| System reaction | UniFood dynamically allocates memory based on the current usage demands, adjusting the allocation to optimize efficiency |
