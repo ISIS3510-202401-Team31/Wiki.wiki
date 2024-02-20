@@ -96,7 +96,8 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What is the proportion of users who have used the pre-order feature in UniFood in the last quarter?  **WHY:** This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery. _(Carlos Pinto)_
 
-- What is the percentage of users willing to pay for a subscription and what services or features would they consider valuable to justify paying? **WHY:** This question focuses on revenue through a subscription that could be useful outside of the development team, in addition to providing information on user preferences for premium features and services. _(Carlos Pinto)_
+- How often do users use the points feature in UniFood to culinary exploration of the university, either in terms of the variety of restaurants they visit and the likelihood of trying new dishes? **WHY:** This question evaluates the points feature in the student dining experience, allowing strategic decisions to be made to improve the app and stakeholders to determine if the points feature is meeting its purpose and if improvements are needed to increase its value to users. _(Carlos Pinto)_
+
 
 ## **_Type *: Combinations from 1 or 2 types_**
 
