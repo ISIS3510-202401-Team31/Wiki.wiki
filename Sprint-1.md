@@ -116,6 +116,10 @@ A Context Canvas is vital in project development, offering a view of key element
 
 2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating.
 
+3. Alex, a new student at the university, has just moved to campus and is eager to explore the local dining options. He's a vegetarian and wants to find restaurants near the university that offer a variety of vegetarian dishes, so he uses UniFood app filter to search for vegetarian friendly restaurants allowing him to discover new places.
+
+4. Rachel, a graduate student, is organizing a study group with her classmates at the university library. They plan to meet for a long time and need a place nearby to grab a quick bite to eat during their break, so she uses UniFood app filter to search for restaurants with quick service option for them to not lose many time.
+
 # Quality Scenarios
 
 | Type               | Description   |
@@ -134,3 +138,22 @@ A Context Canvas is vital in project development, offering a view of key element
 | App status and context | Laura is looking all the available restaurants in the app, so the app is loading a lot of information |
 | Changes in the context | The phone starts to heat due to the big amount of information and other apps running in the background |
 | System reaction | UniFood dynamically allocates memory based on the current usage demands, adjusting the allocation to optimize efficiency |
+
+
+| Type               | Description       |
+| -------------------| ----------------- |
+| Scenario name | Personalized Recommendations |
+| Quality Attributes | Personalization, User Engagement, Performance |
+| App status and context | UniFood is operational, and Emily is logged in with her profile set up. |
+| Changes in the context | Emily has recently explored several vegetarian restaurants through UniFood and rated them positively. |
+| System reaction | UniFood utilizes Emily's past preferences and ratings to generate personalized recommendations, suggesting new vegetarian restaurants that align with her tastes and preferences, enhancing her user experience and engagement with the app. |
+
+
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Seamless Ordering Experience |
+| Quality Attributes | Efficiency, Reliability, Security |
+| App status and context | UniFood is operational, and Alex is logged in with saved payment details. |
+| Changes in the context | Alex decides to order dinner from his favorite Italian restaurant through UniFood. |
+| System reaction | UniFood seamlessly processes Alex's order, utilizing his saved payment information securely, and sends the order directly to the restaurant. UniFood also ensures reliability by promptly addressing any issues that may arise during the ordering process, such as payment verification or restaurant availability, enhancing Alex's overall dining experience. |
