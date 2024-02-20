@@ -121,6 +121,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 4. Rachel, a graduate student, is organizing a study group with her classmates at the university library. They plan to meet for a long time and need a place nearby to grab a quick bite to eat during their break, so she uses UniFood app filter to search for restaurants with quick service option for them to not lose many time.
 
+5. Diego, a high-performance athlete, needs a restaurant with healthy options near the campus gym for lunch after his workout. He uses UniFood to search for restaurants with a "fitness food" filter and checks the nutritional content of the dishes on the digital menus and selects the restaurant that best suits his dietary needs.
+
+
 # Quality Scenarios
 
 | Type               | Description   |
