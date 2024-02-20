@@ -84,7 +84,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 -How often do users use the points feature in UniFood to culinary exploration of the university, either in terms of the variety of restaurants they visit and the likelihood of trying new dishes? (Carlos Pinto ) Why: This question evaluates the points function in students' dining experience, allowing strategic decisions to be made to improve the app, ways to apply marketing, and encourage culinary diversity on campus. In addition, the question would serve to determine if the points function is meeting its purpose and if improvements are needed to increase its value to users.
 
-Translated with DeepL.com (free version)
+
 ## **_Type *: Combinations from 1 or 2 types_**
 
 - Type 2/3/*: What features or functionalities would students find most valuable for enhancing their dining experience through the app? **WHY:** Is type 2 because the user could see on the screen the most used features inside the app and it´s type 3 because user can get that information in order to improve it´s navigation and experience when using it. _(David Rincón)_
