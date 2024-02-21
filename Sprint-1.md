@@ -166,3 +166,23 @@ A Context Canvas is vital in project development, offering a view of key element
 | App status and context | UniFood is operational, and Alex is logged in with saved payment details. |
 | Changes in the context | Alex decides to order dinner from his favorite Italian restaurant through UniFood. |
 | System reaction | UniFood seamlessly processes Alex's order, utilizing his saved payment information securely, and sends the order directly to the restaurant. UniFood also ensures reliability by promptly addressing any issues that may arise during the ordering process, such as payment verification or restaurant availability, enhancing Alex's overall dining experience. |
+
+
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Network Connectivity Interruption |
+| Quality Attributes | Reliability, Availability, Resilience |
+| App status and context | UniFood is operational, and Carmen is using the app to find a restaurant for her date night. |
+| Changes in the context | While browsing, Carmen enters an area with poor network connectivity or experiences a temporary internet outage. |
+| System reaction | UniFood detects the network connectivity issue and promptly notifies Carmen, offering to save her search progress locally. The app continues to function in an offline mode, allowing Carmen to browse through previously loaded restaurant options and read reviews. Once network connectivity is restored, UniFood automatically synchronizes Carmen's actions and updates the app with the latest information, ensuring a seamless user experience despite the connectivity interruption. |
+
+
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Peak Hour Traffic |
+| Quality Attributes | Performance, Efficiency, Scalability |
+| App status and context | UniFood is operational, and Diego is using the app to find a healthy restaurant near the campus gym after his workout. |
+| Changes in the context | Diego finishes his workout during peak hours when many other users are also accessing UniFood to find nearby dining options, leading to increased traffic on the app. |
+| System reaction | UniFood dynamically scales its resources to accommodate the surge in user activity during peak hours, ensuring optimal performance and response times. The app prioritizes Diego's search for healthy dining options by efficiently managing server resources and processing his request without delays. Additionally, UniFood may implement caching mechanisms to reduce server load and improve the overall efficiency of the app during periods of high traffic. |
