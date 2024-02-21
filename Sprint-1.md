@@ -125,6 +125,10 @@ A Context Canvas is vital in project development, offering a view of key element
 
 6. Carmen, a new student on campus, is looking for a quiet place to have dinner with her boyfriend. So, she opens the UniFood app and uses the search filter for restaurants with a "romantic" ambiance. She explores the photos of available restaurants and reads reviews from previous people to find the perfect place for her date.
 
+7. Pedro, a student with food allergies, is looking for a place to eat with his friends after classes. Since he's allergic to gluten, he needs to find restaurants that offer gluten-free options near campus. He uses the UniFood app to filter restaurants with this option and checks the comments from other users to ensure that the restaurant is reliable in terms of food safety for him. After finding a suitable restaurant, Pedro and his friends can enjoy a worry-free meal tailored to his dietary needs.
+
+8. Maria, a busy student who lives near campus, needs to find a restaurant that offers home delivery service near campus. She has an intensive study night with her project group and they can't afford to waste time going to a restaurant. She uses the UniFood app to search for restaurants that offer fast delivery and checks the digital menus to select options that satisfy everyone's tastes in the group. With UniFood's online ordering feature, they can quickly place their order and continue with their study night without interruptions.
+
 # Quality Scenarios
 
 | Type               | Description   |
