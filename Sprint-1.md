@@ -72,7 +72,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the user´s favorite plates of the restaurants visited? **WHY**: User could see in the screen the plates he/she likes the most depending on the quantity bought. _(David Rincón)_
 
-- Which dishes on the menu don't seem to be popular with customers or don't sell well? **WHY**: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. _(Daniel Garcia)_
+- Which dishes on the menu don't seem to be popular with customers or don't sell well? **WHY**: To refine the menu offerings and ensure that they align with customer preferences, thus maximizing customer satisfaction and business profitability. _(Daniel Garcia)_
 
 - How far (in kilometers) is the user from the campus area? **WHY:** When the user enters or leaves the campus area a notification in the app could notify this and show the common food options outside universitary areas, also, it could warn the user about the possible risks of leaving the campus area. _(Jesús Dávila)_
 
@@ -84,7 +84,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
 
-- How does the user rating feature contribute to achieving core business objectives such as enhancing customer satisfaction, and standing out in the market? **WHY**: The question encourages a holistic perspective, prompting consideration of how the feature's implementation can drive tangible benefits for the business._(Daniel Garcia)_
+- How does the user rating feature contribute to achieving core business objectives such as enhancing customer satisfaction, and standing out in the market? **WHY**: It helps the restaurant understand and address customer preferences, leading to improved satisfaction and a competitive edge through positive word-of-mouth and reputation. _(Daniel Garcia)_
 
 ## **_Type 4: Benefits from data_**
 
