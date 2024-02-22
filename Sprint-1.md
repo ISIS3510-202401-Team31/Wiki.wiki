@@ -190,3 +190,19 @@ A Context Canvas is vital in project development, offering a view of key element
 | App status and context | UniFood is operational, and Diego is using the app to find a healthy restaurant near the campus gym after his workout. |
 | Changes in the context | Diego finishes his workout during peak hours when many other users are also accessing UniFood to find nearby dining options, leading to increased traffic on the app. |
 | System reaction | UniFood dynamically scales its resources to accommodate the surge in user activity during peak hours, ensuring optimal performance and response times. The app prioritizes Diego's search for healthy dining options by efficiently managing server resources and processing his request without delays. Additionally, UniFood may implement caching mechanisms to reduce server load and improve the overall efficiency of the app during periods of high traffic. |
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Language Adaptation |
+| Quality Attributes | Usability, Personalization, Accessibility |
+| App status and context | UniFood is operational, and Tom is using it to discover local cuisine near campus. |
+| Changes in the context | Tom, being an exchange student, prefers to use the app in his native language for better understanding. |
+| System reaction | UniFood automatically detects Tom's preferred language based on his device settings or allows him to manually select his language of choice. The app then dynamically translates all menus, restaurant descriptions, and user reviews into Tom's preferred language, enhancing his user experience by making information about local cuisine easily accessible and understandable. |
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Offline Access to Favorites |
+| Quality Attributes | Accessibility, Reliability, Usability |
+| App status and context | UniFood is operational, and Jordan frequently uses it to discover and save his favorite quiet cafes for reading. |
+| Changes in the context | Jordan plans to visit a cafe but realizes he's in an area with poor internet connectivity, making it challenging to access the UniFood app online. |
+| System reaction | UniFood has previously implemented a feature that allows users to save their favorite cafes and access them offline. When Jordan opens the app without an internet connection, it automatically switches to an offline mode, displaying his saved list of favorite quiet cafes with essential details like address, operating hours, and saved reviews. This ensures that Jordan can still find and visit his preferred reading spots even without active internet access, enhancing the app's usability and reliability under varying connectivity conditions. |
