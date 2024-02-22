@@ -206,3 +206,20 @@ A Context Canvas is vital in project development, offering a view of key element
 | App status and context | UniFood is operational, and Jordan frequently uses it to discover and save his favorite quiet cafes for reading. |
 | Changes in the context | Jordan plans to visit a cafe but realizes he's in an area with poor internet connectivity, making it challenging to access the UniFood app online. |
 | System reaction | UniFood has previously implemented a feature that allows users to save their favorite cafes and access them offline. When Jordan opens the app without an internet connection, it automatically switches to an offline mode, displaying his saved list of favorite quiet cafes with essential details like address, operating hours, and saved reviews. This ensures that Jordan can still find and visit his preferred reading spots even without active internet access, enhancing the app's usability and reliability under varying connectivity conditions. |
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Gastronomic Experience Assessment |
+| Quality Attributes | Personalization, Engagement, Usability |
+| App status and context | UniFood is operational, and Pedro has conducted several dining experiences using the app. |
+| Changes in the context | Pedro wants to leave a rating and comment after a positive experience at a restaurant. |
+| System reaction | UniFood allows Pedro to easily leave a rating and comment, contributing to the community and improving the usability of the application. |
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Contextual Recommendations |
+| Quality Attributes | Personalization, Usability, Accessibility |
+| App status and context | UniFood is operational, and Maria is logged in with her configured profile.|
+| Changes in the context | Maria has previously explored vegetarian restaurants and is now looking for new options. |
+| System reaction |UniFood uses Maria's browsing history to offer contextual recommendations, suggesting previously unvisited vegetarian restaurants and improving her engagement with the app. |
+
