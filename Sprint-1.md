@@ -129,6 +129,10 @@ A Context Canvas is vital in project development, offering a view of key element
 
 8. Maria, a busy student who lives near campus, needs to find a restaurant that offers home delivery service near campus. She has an intensive study night with her project group and they can't afford to waste time going to a restaurant. She uses the UniFood app to search for restaurants that offer fast delivery and checks the digital menus to select options that satisfy everyone's tastes in the group. With UniFood's online ordering feature, they can quickly place their order and continue with their study night without interruptions.
 
+9. Tom, an exchange student from abroud, is passionate about experiencing local cuisine as a part of his cultural exploration. However, being unfamiliar with the area, he struggles to find authentic local places near campus. He uses the UniFood app to filter restaurants categorized under "local cuisine", helping him choose a place that offers an authentic dining experience of the local culture.
+
+10. Jordan, a philosophy student, seeks a quiet corner where he can read his books and enjoy a coffee or light meal without the usual campus hustle. He desires a space that combines a cozy atmosphere with the comfort of good food. He uses the UniFood app to search for "quiet" cafes or eateries, the app allows him to explore photos of the venues and read the customer reviews, helping him find the perfect retreat for his reading sessions.
+
 # Quality Scenarios
 
 | Type               | Description   |
