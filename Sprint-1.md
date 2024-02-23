@@ -65,6 +65,8 @@ To understand better our potential users we created user empathy maps.
 
 [User Empathy Map - Nicolas Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14381353/User.Empathy.Map.-.Nicolas.Maldonado.pdf)
 
+[User Empathy Map - Daniel Garcia.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Empathy_Map_Daniel_Garcia.pdf)
+
 
 # Business Questions
 
