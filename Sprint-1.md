@@ -61,6 +61,7 @@ To understand better our potential users we created user empathy maps.
 
 [User Empathy Map - Mariana Díaz.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14381048/User.Empathy.Map.-.Mariana.Diaz.pdf)
 
+[User Empathy Map - David Rincon.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14381104/User.Empathy.Map.-.David.Rincon.pdf)
 
 # Business Questions
 
