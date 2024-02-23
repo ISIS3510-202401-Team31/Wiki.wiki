@@ -140,9 +140,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 4. Rachel, a graduate student, is organizing a study group with her classmates at the university library. They plan to meet for a long time and need a place nearby to grab a quick bite to eat during their break, so she uses UniFood app filter to search for restaurants with quick service option for them to not lose many time.
 
-5. Diego, a high-performance athlete, needs a restaurant with healthy options near the campus gym for lunch after his workout. He uses UniFood to search for restaurants with a "fitness food" filter and checks the nutritional content of the dishes on the digital menus and selects the restaurant that best suits his dietary needs. _(Carlos Pinto)_
+5. Diego, a high-performance athlete, needs a restaurant with healthy options near the campus gym for lunch after his workout. He uses UniFood to search for restaurants with a "fitness food" filter and checks the nutritional content of the dishes on the digital menus and selects the restaurant that best suits his dietary needs. _**(Carlos Pinto)**_
 
-6. Carmen, a new student on campus, is looking for a quiet place to have dinner with her boyfriend. So, she opens the UniFood app and uses the search filter for restaurants with a "romantic" ambiance. She explores the photos of available restaurants and reads reviews from previous people to find the perfect place for her date. _(Carlos Pinto)_
+6. Carmen, a new student on campus, is looking for a quiet place to have dinner with her boyfriend. So, she opens the UniFood app and uses the search filter for restaurants with a "romantic" ambiance. She explores the photos of available restaurants and reads reviews from previous people to find the perfect place for her date. _**(Carlos Pinto)**_
 
 7. Pedro, a student with food allergies, is looking for a place to eat with his friends after classes. Since he's allergic to gluten, he needs to find restaurants that offer gluten-free options near campus. He uses the UniFood app to filter restaurants with this option and checks the comments from other users to ensure that the restaurant is reliable in terms of food safety for him. After finding a suitable restaurant, Pedro and his friends can enjoy a worry-free meal tailored to his dietary needs. _**(David)**_
 
@@ -282,4 +282,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | A regular user is making petitions to access to secret information like passwords or usernames |
 | System reaction | UniFood's backend service should identify that the user doesn't have the permissions to access to the data and deny the access to the system |
 
+# Prototype 
+
+**Figma**: [Figma Prototype](https://www.figma.com/proto/oX5n9hRnwuMY4NZUXW8XCE/Prototype?type=design&node-id=1-4&t=IBewVV3hefxyYrii-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4)
+
+**Video**: 
 
