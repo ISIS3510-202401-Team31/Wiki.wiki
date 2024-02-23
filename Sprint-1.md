@@ -222,7 +222,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood dynamically scales its resources to accommodate the surge in user activity during peak hours, ensuring optimal performance and response times. The app prioritizes Diego's search for healthy dining options by efficiently managing server resources and processing his request without delays. Additionally, UniFood may implement caching mechanisms to reduce server load and improve the overall efficiency of the app during periods of high traffic. |
 
 
-7. 
+7. Nicolas
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -232,7 +232,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Tom, being an exchange student, prefers to use the app in his native language for better understanding. |
 | System reaction | UniFood automatically detects Tom's preferred language based on his device settings or allows him to manually select his language of choice. The app then dynamically translates all menus, restaurant descriptions, and user reviews into Tom's preferred language, enhancing his user experience by making information about local cuisine easily accessible and understandable. |
 
-8. 
+8. Nicolas
 
 | Type               | Description           |
 | -------------------| --------------------- |
