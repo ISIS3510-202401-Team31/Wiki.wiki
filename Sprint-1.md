@@ -132,9 +132,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 # Functional Scenarios
 
-1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus. (Mariana)
+1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus. _**(Mariana)**_
 
-2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating. (Mariana)
+2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating. _**(Mariana)**_
 
 3. Alex, a new student at the university, has just moved to campus and is eager to explore the local dining options. He's a vegetarian and wants to find restaurants near the university that offer a variety of vegetarian dishes, so he uses UniFood app filter to search for vegetarian friendly restaurants allowing him to discover new places.
 
