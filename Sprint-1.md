@@ -96,7 +96,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What is the amount of users who have used the app in the last 30 days ? **WHY:** This question would serve stakeholders focused on assessing the app's performance. _(Carlos Pinto)_
 
-- How often do users use the points feature in UniFood to culinary exploration of the university, either in terms of the variety of restaurants they visit and the likelihood of trying new dishes? **WHY:** This question evaluates the points feature in the student dining experience, allowing strategic decisions to be made to improve the app and stakeholders to determine if the points feature is meeting its purpose and if improvements are needed to increase its value to users. _(Carlos Pinto)_
+- How could we use user gastronomic preference data on UniFood to personalize marketing strategies and promotions, maximizing the effectiveness of our campaigns over the next two quarters? **WHY:** This question focuses on the benefit of personalizing marketing strategies according to user preferences, benefits that can be found from the data. _(Carlos Pinto)_
 
 
 ## **_Type *: Combinations from 1 or 2 types_**
