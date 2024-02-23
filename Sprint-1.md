@@ -243,8 +243,17 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Type               | Description           |
 | -------------------| --------------------- |
 | Scenario name | Overload of the backend service |
-| Quality Attributes | Availability, Scalability, Security |
+| Quality Attributes | Availability, Resilence |
 | App status and context | UniFood is operational and the users are using the app normally |
 | Changes in the context| An unknown ammount of data traffic overloads the backend service from different devices |
 | System reaction | UniFood should show a notification to the users saying that the application have issues right now and limit the ammount of petitions that the backend service could handle |
+
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Unauthorized data access |
+| Quality Attributes | Security |
+| App status and context | UniFood is operational and the users are using the app normally |
+| Changes in the context | A regular user is making petitions to access to secret information like passwords or usernames |
+| System reaction | UniFood's backend service should identify that the user doesn't have the permissions to access to the data and deny the access to the system |
+
 
