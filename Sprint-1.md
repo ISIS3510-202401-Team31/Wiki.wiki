@@ -132,9 +132,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 # Functional Scenarios
 
-1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus.
+1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus. (Mariana)
 
-2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating.
+2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating. (Mariana)
 
 3. Alex, a new student at the university, has just moved to campus and is eager to explore the local dining options. He's a vegetarian and wants to find restaurants near the university that offer a variety of vegetarian dishes, so he uses UniFood app filter to search for vegetarian friendly restaurants allowing him to discover new places.
 
@@ -158,6 +158,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 # Quality Scenarios
 
+1. Mariana
+
 | Type               | Description   |
 | -------------------| ------------- |
 | Scenario name      |  Luminosity changes |
@@ -166,6 +168,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Simon enters a room with low luminosity |
 | System reaction | UniFood automatically adjusts its display settings, ensuring readability and efficient navigation for Simon even in low-luminosity conditions |
 
+2. Mariana
 
 | Type               | Description   |
 | -------------------| ------------- |
@@ -175,6 +178,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | The phone starts to heat due to the big amount of information and other apps running in the background |
 | System reaction | UniFood dynamically allocates memory based on the current usage demands, adjusting the allocation to optimize efficiency |
 
+3. 
 
 | Type               | Description       |
 | -------------------| ----------------- |
@@ -185,6 +189,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood utilizes Emily's past preferences and ratings to generate personalized recommendations, suggesting new vegetarian restaurants that align with her tastes and preferences, enhancing her user experience and engagement with the app. |
 
 
+4. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -195,6 +200,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood seamlessly processes Alex's order, utilizing his saved payment information securely, and sends the order directly to the restaurant. UniFood also ensures reliability by promptly addressing any issues that may arise during the ordering process, such as payment verification or restaurant availability, enhancing Alex's overall dining experience. |
 
 
+5. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -205,6 +211,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood detects the network connectivity issue and promptly notifies Carmen, offering to save her search progress locally. The app continues to function in an offline mode, allowing Carmen to browse through previously loaded restaurant options and read reviews. Once network connectivity is restored, UniFood automatically synchronizes Carmen's actions and updates the app with the latest information, ensuring a seamless user experience despite the connectivity interruption. |
 
 
+6. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -214,6 +221,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Diego finishes his workout during peak hours when many other users are also accessing UniFood to find nearby dining options, leading to increased traffic on the app. |
 | System reaction | UniFood dynamically scales its resources to accommodate the surge in user activity during peak hours, ensuring optimal performance and response times. The app prioritizes Diego's search for healthy dining options by efficiently managing server resources and processing his request without delays. Additionally, UniFood may implement caching mechanisms to reduce server load and improve the overall efficiency of the app during periods of high traffic. |
 
+
+7. 
+
 | Type               | Description           |
 | -------------------| --------------------- |
 | Scenario name | Language Adaptation |
@@ -221,6 +231,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | App status and context | UniFood is operational, and Tom is using it to discover local cuisine near campus. |
 | Changes in the context | Tom, being an exchange student, prefers to use the app in his native language for better understanding. |
 | System reaction | UniFood automatically detects Tom's preferred language based on his device settings or allows him to manually select his language of choice. The app then dynamically translates all menus, restaurant descriptions, and user reviews into Tom's preferred language, enhancing his user experience by making information about local cuisine easily accessible and understandable. |
+
+8. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -230,6 +242,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Jordan plans to visit a cafe but realizes he's in an area with poor internet connectivity, making it challenging to access the UniFood app online. |
 | System reaction | UniFood has previously implemented a feature that allows users to save their favorite cafes and access them offline. When Jordan opens the app without an internet connection, it automatically switches to an offline mode, displaying his saved list of favorite quiet cafes with essential details like address, operating hours, and saved reviews. This ensures that Jordan can still find and visit his preferred reading spots even without active internet access, enhancing the app's usability and reliability under varying connectivity conditions. |
 
+9. 
+
 | Type               | Description           |
 | -------------------| --------------------- |
 | Scenario name | Gastronomic Experience Assessment |
@@ -237,6 +251,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | App status and context | UniFood is operational, and Pedro has conducted several dining experiences using the app. |
 | Changes in the context | Pedro wants to leave a rating and comment after a positive experience at a restaurant. |
 | System reaction | UniFood allows Pedro to easily leave a rating and comment, contributing to the community and improving the usability of the application. |
+
+10. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -246,6 +262,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Maria has previously explored vegetarian restaurants and is now looking for new options. |
 | System reaction |UniFood uses Maria's browsing history to offer contextual recommendations, suggesting previously unvisited vegetarian restaurants and improving her engagement with the app. |
 
+11. 
+
 | Type               | Description           |
 | -------------------| --------------------- |
 | Scenario name | Overload of the backend service |
@@ -253,6 +271,8 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | App status and context | UniFood is operational and the users are using the app normally |
 | Changes in the context| An unknown ammount of data traffic overloads the backend service from different devices |
 | System reaction | UniFood should show a notification to the users saying that the application have issues right now and limit the ammount of petitions that the backend service could handle |
+
+12. 
 
 | Type               | Description           |
 | -------------------| --------------------- |
