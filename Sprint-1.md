@@ -150,6 +150,10 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 10. Jordan, a philosophy student, seeks a quiet corner where he can read his books and enjoy a coffee or light meal without the usual campus hustle. He desires a space that combines a cozy atmosphere with the comfort of good food. He uses the UniFood app to search for "quiet" cafes or eateries, the app allows him to explore photos of the venues and read the customer reviews, helping him find the perfect retreat for his reading sessions.
 
+11. Alejandro, a student with low weekly money, he needs to save the most ammount of money when he have to buy food around the campus. He uses the UniFood app to earn points by buying in his favorite restaurant and reporting it in the app.
+
+12. Gabriel, a student who is very hungry has not enough money to buy a lunch right now. He uses the UniFood app to use the acumulated points in the Doña Blanca's restaurant to get a 75% off in a lunch.
+
 # Quality Scenarios
 
 | Type               | Description   |
