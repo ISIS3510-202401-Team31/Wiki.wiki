@@ -70,9 +70,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the most visited restaurants of the ones suggested by the app that users visit? **WHY**: Users could see in their screen the most visited restaurants by students. _(David Rincón)_
 
-- What are the user´s favorite plates of the restaurants visited? **WHY**: User could see in the screen the plates he/she likes the most depending on the quantity bought. _(David Rincón)_
+- What are the user´s favorite dishes of the restaurants visited? **WHY**: User could see in the screen the plates he/she likes the most depending on the quantity bought. _(David Rincón)_
 
-- Which dishes on the menu don't seem to be popular with customers or don't sell well? **WHY**: To refine the menu offerings and ensure that they align with customer preferences, thus maximizing customer satisfaction and business profitability. _(Daniel Garcia)_
+- Which restaurants do users like due to its high nutritional value? **WHY**: The interface could be adapted to show an icon or special word on those restaurants that are healthier or have a good nutritional value. _(Daniel Garcia)_
 
 - How far (in kilometers) is the user from the campus area? **WHY:** When the user enters or leaves the campus area a notification in the app could notify this and show the common food options outside universitary areas, also, it could warn the user about the possible risks of leaving the campus area. _(Jesús Dávila)_
 
@@ -82,9 +82,9 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - What are the key features or functionalities that users are requesting the most, and how con we prioritize their development and implementation?  **WHY**: If we can determine which are the key features or functionalities, we could give more importance to the development of these. _(Nicolas Maldonado)_
 
-- Are there any accessibility considerations that need to be addressed to ensure the feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
+- Are there any issues concerning accessibility that need to be addressed to ensure the "set preferences" feature is usable by all users, including those with disabilities?  **WHY**: The question addresses the importance of inclusivity and ensuring that all users, including those with disabilities, can effectively use the feature._(Daniel Garcia)_
 
-- How does the user rating feature contribute to achieving core business objectives such as enhancing customer satisfaction, and standing out in the market? **WHY**: It helps the restaurant understand and address customer preferences, leading to improved satisfaction and a competitive edge through positive word-of-mouth and reputation. _(Daniel Garcia)_
+- Is the app correctly ensuring that user can post and read reviews about restaurants and dishes? **WHY**: It helps developers maintain correctly the feature that allows to build a community within the app. _(Daniel Garcia)_
 
 ## **_Type 4: Benefits from data_**
 
@@ -94,7 +94,7 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - How many users use the offers and discounts from local restaurants promoted through the UniFood application? **WHY:** This question asks stkeholders can observe revenue through offers and discounts promoted in the app. The information gathered could be valuable for improving marketing strategies and promotions. _(Carlos Pinto)_
 
-- What is the proportion of users who have used the pre-order feature in UniFood in the last quarter?  **WHY:** This question would serve stakeholders focused on assessing users' willingness to pay additional fees for premium services, specifically related to early delivery. _(Carlos Pinto)_
+- What is the amount of users who have used the app in the last 30 days ? **WHY:** This question would serve stakeholders focused on assessing the app's performance. _(Carlos Pinto)_
 
 - How often do users use the points feature in UniFood to culinary exploration of the university, either in terms of the variety of restaurants they visit and the likelihood of trying new dishes? **WHY:** This question evaluates the points feature in the student dining experience, allowing strategic decisions to be made to improve the app and stakeholders to determine if the points feature is meeting its purpose and if improvements are needed to increase its value to users. _(Carlos Pinto)_
 
