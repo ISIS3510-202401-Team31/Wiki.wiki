@@ -111,6 +111,12 @@ A Context Canvas is vital in project development, offering a view of key element
 
 - Type 2/4/*: What areas of the application do you observe a higher abandonment rate or lower feature utilization from last month's survey feedback from new users and subscribers?  **WHY:** This question seeks to combine improving user experience (Type 2) from surveys to improve the interface and with the possibility of generating revenue through new features (Type 4), offering a solution that benefits both users and the business. _(Carlos Pinto)_
 
+# VD Map
+
+A visualization data (VD) Map is indispensable for project success, providing a streamlined view of data sources, key activities and business questions. By mapping out these elements, it enhances team coordination and ensures a focused approach to delivering value throughout the project lifecycle.
+
+[VD_Map](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/a313f336-8397-480b-8e5c-bee4a4d41218)
+
 # Functional Scenarios
 
 1. Simon, a college student, wants to look for Italian restaurants near campus because that's his favorite food but he doesn't know good restaurants nearby, he uses UniFood app by filtering restaurants with this type of food to have a good meal at campus.
