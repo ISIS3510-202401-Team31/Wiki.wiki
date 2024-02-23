@@ -240,3 +240,11 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Maria has previously explored vegetarian restaurants and is now looking for new options. |
 | System reaction |UniFood uses Maria's browsing history to offer contextual recommendations, suggesting previously unvisited vegetarian restaurants and improving her engagement with the app. |
 
+| Type               | Description           |
+| -------------------| --------------------- |
+| Scenario name | Overload of the backend service |
+| Quality Attributes | Availability, Scalability, Security |
+| App status and context | UniFood is operational and the users are using the app normally |
+| Changes in the context| An unknown ammount of data traffic overloads the backend service from different devices |
+| System reaction | UniFood should show a notification to the users saying that the application have issues right now and limit the ammount of petitions that the backend service could handle |
+
