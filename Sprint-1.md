@@ -144,9 +144,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 6. Carmen, a new student on campus, is looking for a quiet place to have dinner with her boyfriend. So, she opens the UniFood app and uses the search filter for restaurants with a "romantic" ambiance. She explores the photos of available restaurants and reads reviews from previous people to find the perfect place for her date. _(Carlos Pinto)_
 
-7. Pedro, a student with food allergies, is looking for a place to eat with his friends after classes. Since he's allergic to gluten, he needs to find restaurants that offer gluten-free options near campus. He uses the UniFood app to filter restaurants with this option and checks the comments from other users to ensure that the restaurant is reliable in terms of food safety for him. After finding a suitable restaurant, Pedro and his friends can enjoy a worry-free meal tailored to his dietary needs.
+7. Pedro, a student with food allergies, is looking for a place to eat with his friends after classes. Since he's allergic to gluten, he needs to find restaurants that offer gluten-free options near campus. He uses the UniFood app to filter restaurants with this option and checks the comments from other users to ensure that the restaurant is reliable in terms of food safety for him. After finding a suitable restaurant, Pedro and his friends can enjoy a worry-free meal tailored to his dietary needs. _**(David)**_
 
-8. Maria, a busy student who lives near campus, needs to find a restaurant that offers home delivery service near campus. She has an intensive study night with her project group and they can't afford to waste time going to a restaurant. She uses the UniFood app to search for restaurants that offer fast delivery and checks the digital menus to select options that satisfy everyone's tastes in the group. With UniFood's online ordering feature, they can quickly place their order and continue with their study night without interruptions.
+8. Maria, a busy student who lives near campus, needs to find a restaurant that offers home delivery service near campus. She has an intensive study night with her project group and they can't afford to waste time going to a restaurant. She uses the UniFood app to search for restaurants that offer fast delivery and checks the digital menus to select options that satisfy everyone's tastes in the group. With UniFood's online ordering feature, they can quickly place their order and continue with their study night without interruptions. _**(David)**_
 
 9. Tom, an exchange student from abroud, is passionate about experiencing local cuisine as a part of his cultural exploration. However, being unfamiliar with the area, he struggles to find authentic local places near campus. He uses the UniFood app to filter restaurants categorized under "local cuisine", helping him choose a place that offers an authentic dining experience of the local culture. _**(Nicolas)**_
 
@@ -200,7 +200,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood seamlessly processes Alex's order, utilizing his saved payment information securely, and sends the order directly to the restaurant. UniFood also ensures reliability by promptly addressing any issues that may arise during the ordering process, such as payment verification or restaurant availability, enhancing Alex's overall dining experience. |
 
 
-5. 
+5. David
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -211,7 +211,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood detects the network connectivity issue and promptly notifies Carmen, offering to save her search progress locally. The app continues to function in an offline mode, allowing Carmen to browse through previously loaded restaurant options and read reviews. Once network connectivity is restored, UniFood automatically synchronizes Carmen's actions and updates the app with the latest information, ensuring a seamless user experience despite the connectivity interruption. |
 
 
-6. 
+6. David
 
 | Type               | Description           |
 | -------------------| --------------------- |
