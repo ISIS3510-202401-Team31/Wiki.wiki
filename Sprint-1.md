@@ -128,7 +128,7 @@ To understand better our potential users we created user empathy maps.
 
 A visualization data (VD) Map is indispensable for project success, providing a streamlined view of data sources, key activities and business questions. By mapping out these elements, it enhances team coordination and ensures a focused approach to delivering value throughout the project lifecycle.
 
-[VD_Map](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/a313f336-8397-480b-8e5c-bee4a4d41218)
+[VD_Map](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/64197023-4b0c-4747-90f7-c296ee7c7282)
 
 # Functional Scenarios
 
