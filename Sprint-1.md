@@ -63,6 +63,9 @@ To understand better our potential users we created user empathy maps.
 
 [User Empathy Map - David Rincon.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14381104/User.Empathy.Map.-.David.Rincon.pdf)
 
+[User Empathy Map - Nicolas Maldonado.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14381353/User.Empathy.Map.-.Nicolas.Maldonado.pdf)
+
+
 # Business Questions
 
 ## **_Type 1: App Telemetry_**
