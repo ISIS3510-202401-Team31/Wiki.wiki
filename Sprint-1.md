@@ -55,6 +55,11 @@ A Context Canvas is vital in project development, offering a view of key element
 
 [Context Canvas.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14313055/Context.Canvas.pdf)
 
+# Empathy Maps
+
+To understand better our potential users we created user empathy maps about the people we interviewed regarding the topic of the Gastronomic Offer App, all the files are linked down below.
+
+
 # Business Questions
 
 ## **_Type 1: App Telemetry_**
