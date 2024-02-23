@@ -136,9 +136,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 2. Laura, a psychology student wants to try the new restaurant near campus, _Casa Vecchia_ but she isn't sure if it's good and she'd like to have more insights, so she uses UniFood app to access restaurant's comment section and check it's rating. _**(Mariana)**_
 
-3. Alex, a new student at the university, has just moved to campus and is eager to explore the local dining options. He's a vegetarian and wants to find restaurants near the university that offer a variety of vegetarian dishes, so he uses UniFood app filter to search for vegetarian friendly restaurants allowing him to discover new places.
+3. Alex, a new student at the university, has just moved to campus and is eager to explore the local dining options. He's a vegetarian and wants to find restaurants near the university that offer a variety of vegetarian dishes, so he uses UniFood app filter to search for vegetarian friendly restaurants allowing him to discover new places. _**(Daniel)**_
 
-4. Rachel, a graduate student, is organizing a study group with her classmates at the university library. They plan to meet for a long time and need a place nearby to grab a quick bite to eat during their break, so she uses UniFood app filter to search for restaurants with quick service option for them to not lose many time.
+4. Rachel, a graduate student, is organizing a study group with her classmates at the university library. They plan to meet for a long time and need a place nearby to grab a quick bite to eat during their break, so she uses UniFood app filter to search for restaurants with quick service option for them to not lose many time._**(Daniel)**_
 
 5. Diego, a high-performance athlete, needs a restaurant with healthy options near the campus gym for lunch after his workout. He uses UniFood to search for restaurants with a "fitness food" filter and checks the nutritional content of the dishes on the digital menus and selects the restaurant that best suits his dietary needs. _**(Carlos Pinto)**_
 
@@ -178,7 +178,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | The phone starts to heat due to the big amount of information and other apps running in the background |
 | System reaction | UniFood dynamically allocates memory based on the current usage demands, adjusting the allocation to optimize efficiency |
 
-3. 
+3. Daniel
 
 | Type               | Description       |
 | -------------------| ----------------- |
@@ -189,7 +189,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | System reaction | UniFood utilizes Emily's past preferences and ratings to generate personalized recommendations, suggesting new vegetarian restaurants that align with her tastes and preferences, enhancing her user experience and engagement with the app. |
 
 
-4. 
+4. Daniel
 
 | Type               | Description           |
 | -------------------| --------------------- |
