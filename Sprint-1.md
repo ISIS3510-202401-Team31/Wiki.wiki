@@ -298,4 +298,4 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 # Ethics Video
 
-[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ESu8C085Z5xEkyWn4JpfavIBainG1PWVE6t1Q_SouvtsPQ?e=wVyGfF)
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EXrwyiXiL2xJhKIauhPDJvIB5GGvd1qK5DJnwDJRnFe36w)
