@@ -18,11 +18,16 @@ UniFood is the all-in-one campus dining app, offering a seamless and diverse foo
 
 # Personas 
 
-## Prospective Personas
+## Prospective Persona
 
 Prospective personas display user insights, guiding product development to align with genuine user needs, ensuring a user-centric approach and heightened project success. They serve as a compass for crafting solutions that resonate with the intended audience.
 
 * [Persona1-Simon](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67fec453-fb05-4726-807d-1734612728bf) - **Simon** who eats at campus every day.
+
+## Personas 
+
+This refers to other potential clients for the app.
+
 * [Persona2-Laura](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona2-Laura.pdf) - **Laura** who eats at campus occasionally.
 * [Persona3-Juan](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Persona3-Juan.pdf) - **Juan** who always brings his lunch from home.
 
@@ -289,7 +294,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 **Figma**: [Figma Prototype](https://www.figma.com/proto/oX5n9hRnwuMY4NZUXW8XCE/Prototype?type=design&node-id=1-4&t=IBewVV3hefxyYrii-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A4)
 
-**Video**: 
+**Video**: [Prototype Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ES7elvQcpfdNgwrJGFp8LUkBfe5-fzcbzdUNCrpYhUAv6g)
 
 
 # Ethics Video
