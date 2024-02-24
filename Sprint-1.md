@@ -75,7 +75,6 @@ To understand better our potential users we created user empathy maps.
 [User Empathy Map - Carlos Pinto R.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14391139/User.Empathy.Map.-.Carlos.Pinto.R.pdf)
 
 
-
 # Business Questions
 
 ## **_Type 1: App Telemetry_**
@@ -160,9 +159,9 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 10. Jordan, a philosophy student, seeks a quiet corner where he can read his books and enjoy a coffee or light meal without the usual campus hustle. He desires a space that combines a cozy atmosphere with the comfort of good food. He uses the UniFood app to search for "quiet" cafes or eateries, the app allows him to explore photos of the venues and read the customer reviews, helping him find the perfect retreat for his reading sessions. _**(Nicolas)**_
 
-11. Alejandro, a student with low weekly money, he needs to save the most ammount of money when he have to buy food around the campus. He uses the UniFood app to earn points by buying in his favorite restaurant and reporting it in the app.
+11. Alejandro, a student with low weekly money, he needs to save the most ammount of money when he have to buy food around the campus. He uses the UniFood app to earn points by buying in his favorite restaurant and reporting it in the app. _**(Jesús)**_
 
-12. Gabriel, a student who is very hungry has not enough money to buy a lunch right now. He uses the UniFood app to use the acumulated points in the Doña Blanca's restaurant to get a 75% off in a lunch.
+12. Gabriel, a student who is very hungry has not enough money to buy a lunch right now. He uses the UniFood app to use the acumulated points in the Doña Blanca's restaurant to get a 75% off in a lunch. _**(Jesús)**_
 
 # Quality Scenarios
 
@@ -270,7 +269,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context | Maria has previously explored vegetarian restaurants and is now looking for new options. |
 | System reaction |UniFood uses Maria's browsing history to offer contextual recommendations, suggesting previously unvisited vegetarian restaurants and improving her engagement with the app. |
 
-11. 
+11. Jesús
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -280,7 +279,7 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 | Changes in the context| An unknown ammount of data traffic overloads the backend service from different devices |
 | System reaction | UniFood should show a notification to the users saying that the application have issues right now and limit the ammount of petitions that the backend service could handle |
 
-12. 
+12. Jesús
 
 | Type               | Description           |
 | -------------------| --------------------- |
@@ -298,3 +297,5 @@ A visualization data (VD) Map is indispensable for project success, providing a 
 
 
 # Ethics Video
+
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/ESu8C085Z5xEkyWn4JpfavIBainG1PWVE6t1Q_SouvtsPQ?e=wVyGfF)
