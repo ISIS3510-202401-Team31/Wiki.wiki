@@ -1,0 +1,1 @@
+The main purpose of this week was to understand the value propositIon of our app and define parts essential to the UI.
