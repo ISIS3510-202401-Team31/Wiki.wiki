@@ -19,7 +19,6 @@ This is the Wiki for our Mobile App Development Course
   * [MS3](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS3)
   * [MS4](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS4)
 - [Sprint 2](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/Sprint-2)
-  * [MS5](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS5)
   * [MS6](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS6)
   * [MS7](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS7)
   * [MS8](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS8)
