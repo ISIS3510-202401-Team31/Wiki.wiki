@@ -12,5 +12,9 @@ UniFood's smart features are designed to enhance the overall dining experience f
 
 **Community Building**: UniFood goes beyond being just a food app; it becomes a community builder. Shared reviews, food discovery , and more features to encourage social interactions and shared experiences among students. This not only creates a sense of community but also adds a fun and social aspect to the dining experience.
 
-## 
+## How the CAS features help me to generate value?
+
+Location-based features in a context-aware system provide valuable information about a user's geographical position
+
+- UniFood seamlessly transitions between campus locations, adjusting the available restaurants and menus based on the user's current campus or designated location.
 
