@@ -30,6 +30,20 @@ For the UniFood app we are using earthy-like colors, in a sense that allows user
 
 In our application, we've carefully selected a total of four fonts to elevate the visual appeal and convey a cohesive design language. Two of these fonts take center stage, specifically used for titles and supplementary banners associated with headings. The remaining two fonts are thoughtfully chosen for the overall text throughout the app, each assigned based on functionality and placement. This strategic font selection enhances readability and user experience, contributing to a harmonious and aesthetically pleasing interface.
 
+| UniFood example | Font name |
+| ------------- | ------------- |
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/052b8d04-b036-4d42-85c4-293953bdf5d3)  | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/e05ece0d-bd9f-4436-97fa-30f33d0c59bd) |
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/fcfc8a1e-3f1b-45af-95d1-4977fc01b580)  | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/fd34b422-6e27-4352-8283-63b417c58934) |
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/c9b014e2-6354-41e0-8c1c-1419e80e0d1e)  |  ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/74b98191-946e-4e76-9e5f-a9809f926b63) |
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/cbbce4ec-d93f-4c42-85ec-04fc23b9dca0)  | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/0fabe45a-8470-476c-bdff-5088517ae360) |
+
+  
+
+
+
+
+
+
 
 
 
