@@ -18,3 +18,23 @@ Location-based features in a context-aware system provide valuable information a
 
 - UniFood seamlessly transitions between campus locations, adjusting the available restaurants and menus based on the user's current campus or designated location.
 
+# UX/UI Aspects
+
+## Color Palette
+
+For the UniFood app we are using earthy-like colors, in a sense that allows users to feel confident in the UI and is easy to navigate due to the correct placement and use of colors.
+
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/a83cfce1-5053-4e0f-aa80-7d83948c6d41)
+
+## Fonts
+
+In our application, we've carefully selected a total of four fonts to elevate the visual appeal and convey a cohesive design language. Two of these fonts take center stage, specifically used for titles and supplementary banners associated with headings. The remaining two fonts are thoughtfully chosen for the overall text throughout the app, each assigned based on functionality and placement. This strategic font selection enhances readability and user experience, contributing to a harmonious and aesthetically pleasing interface.
+
+
+
+
+
+
+
+
+
