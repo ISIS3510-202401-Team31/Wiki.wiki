@@ -37,11 +37,19 @@ In our application, we've carefully selected a total of four fonts to elevate th
 | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/c9b014e2-6354-41e0-8c1c-1419e80e0d1e)  |  ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/74b98191-946e-4e76-9e5f-a9809f926b63) |
 | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/cbbce4ec-d93f-4c42-85ec-04fc23b9dca0)  | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/0fabe45a-8470-476c-bdff-5088517ae360) |
 
-# Icons
+## Icons
 
 For the Figma prototype we used icons from Flat Icon page, for the implementation and native prototypes we could try to use the same image icons or use the default Icon library from the different frameworks
 
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/28dca22d-4f81-42f2-982c-5bed6e7336cc)
+
+## Images and Illustrations
+
+Due to the app's purpose and intend within the community, the images used in the app won't be from an specific library or somethin related, they will be directly from the restaurant's info, but they will have different presentations, like circled avatars, banners and inside cards.
+
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/67a433d6-f0e8-40f1-b14b-3d9369e09e72)
+
+## Navigational Patterns
 
 
   
