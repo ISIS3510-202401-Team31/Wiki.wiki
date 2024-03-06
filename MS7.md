@@ -54,7 +54,7 @@ Due to the app's purpose and intend within the community, the images used in the
 Regarding Navigational Patterns we have an infinite scroll on the restaurants display to show all the existing restaurants without any limit, additionally there are a few buttons that help the user access his profile or return to the previous page but we didn't see necessary a navigation bar because of the features we will be implementing. In the profile view there is a list of options that allow the user to select to which page related directly to the user, like points or preferences.
 
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/a581bd9d-c2ce-492b-bea4-f64b3e26bfac)
-![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/54b5f4a9-da98-4541-bcc6-c4298821fe29)
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/b71b3e61-601e-4d21-a20a-2522f2fdeef4)
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/2c3a9a5a-2d34-426d-92e0-f59f0da5140e)
 
 # Implemented Views
