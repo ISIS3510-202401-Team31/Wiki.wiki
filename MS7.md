@@ -67,8 +67,9 @@ Regarding Navigational Patterns we have an infinite scroll on the restaurants di
 | ![figma view](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/c578c339-025d-4e65-be4f-695b1eb7e772) | ![implemented view](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/69c2c9ec-1832-441e-a407-7eb9754d1e1e) |
 | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/024b7e85-570b-4b14-8372-625029900442)  |![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/6704d13a-aedd-4e1d-b551-ec1a37eff51d) |
 | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/cbcec8d1-ab55-4d86-9d29-f79a8b7aae56)  | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/69fd4caf-2910-4870-9a02-89021f62ee77) |
-
-
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/8092e80a-2f33-4b41-968d-aff4864caa49) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/be124c22-0383-494c-b26c-0b4c3c16dfce) |
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/7e36c7bd-4c85-4b39-ace4-bfa4012f30ec) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/b689c6f8-3eaf-475e-b10c-55b82e8bc610)| 
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/6a28a16d-71cd-4a59-b2ba-829061b1b155) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/f0f6c028-fe2b-4c13-88b4-8ea8b74e8abe)|
 
 ## Kotlin
   
