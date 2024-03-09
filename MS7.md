@@ -76,7 +76,7 @@ Regarding Navigational Patterns we have an infinite scroll on the restaurants di
   
 | Figma view| Implemented view |
 | ------------- | ------------- |
-| ![figma view](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/c578c339-025d-4e65-be4f-695b1eb7e772) | ![implemented view] 
+| ![figma view](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/c578c339-025d-4e65-be4f-695b1eb7e772) | ![implemented view] (https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Inicio_Unifood.png)
 
 
 
