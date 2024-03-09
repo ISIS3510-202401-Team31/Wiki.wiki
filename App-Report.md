@@ -18,8 +18,11 @@ App Reports offer invaluable insights into mobile app performance, user behavior
 
 ## Flutter
 
-[App Report  - Flutter.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14531019/App.Report.-.Flutter.pdf)
+[App Report  - Sprint 2 - Flutter.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14531019/App.Report.-.Flutter.pdf)
 
 ## Kotlin
+
+[App Report - Sprint 2 - Kotlin.pdf](https://github.com/ISIS3510-202401-Team31/Wiki/files/14548163/App.Report.-.Sprint.2.-.Kotlin.pdf)
+
 
 
