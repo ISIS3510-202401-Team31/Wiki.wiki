@@ -78,7 +78,11 @@ Regarding Navigational Patterns we have an infinite scroll on the restaurants di
 | ------------- | ------------- |
 | ![figma view](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/c578c339-025d-4e65-be4f-695b1eb7e772) | ![implemented view](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/Inicio_Unifood.png) |
 | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/024b7e85-570b-4b14-8372-625029900442) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/login_Unifood.png) |
-| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/cbcec8d1-ab55-4d86-9d29-f79a8b7aae56) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/signUp_Unifood.png)
+| ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/cbcec8d1-ab55-4d86-9d29-f79a8b7aae56) | ![image](https://github.com/ISIS3510-202401-Team31/Wiki/blob/main/Files/signUp_Unifood.png)|
+|<img width="284" alt="profileUserFigma" src="https://github.com/ISIS3510-202401-Team31/Wiki/assets/98607003/74fdd35b-6465-48f4-ba05-0f98e78f8a6e">|<img width="297" alt="Profileview" src="https://github.com/ISIS3510-202401-Team31/Wiki/assets/98607003/eb2ff2ae-2c38-4a4a-a612-a47e370ae8ab">|
+|<img width="286" alt="RestaurantViewFigma" src="https://github.com/ISIS3510-202401-Team31/Wiki/assets/98607003/064e51be-1f0a-4ce7-98b3-507f6617509c">|<img width="247" alt="RestauranView" src="https://github.com/ISIS3510-202401-Team31/Wiki/assets/98607003/600e389a-69f8-4170-8fef-6b821c724505">|
+
+
 
 
 
