@@ -19,3 +19,11 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/875c06bf-3a35-4f2f-ba1b-ff578e5764ea)
 
 What we aim to achieve with this pipeline is to gather data from mobile devices. Firebase Firestore will handle this data collection, following which we'll undergo some processes to analyze the information and create dashboards, implement necessary notifications, and potentially provide a data science service. Our plan is to accomplish this using services offered by Google Analytics and Crashlytics.
+
+# Architectural Design
+## Diagrams and Rationale
+## Candidate Deployments
+### Firebase Deployment
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/dd292ea6-3f5e-4730-b202-3f916816ce08)
+### Other Deployment
+
