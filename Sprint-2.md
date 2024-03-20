@@ -30,7 +30,7 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/d4d9970f-4454-4b2a-a633-7f402aef3610)
 
 ### Architecture Styles used in the deployments
-- Client-Server: 
+- Client-Server: for the Flask server
 - Rest: for the requests with the Firebase server/database
 - Pipe & Filter: for the analytics pipeline
 ## Architecture and Design Patterns used
@@ -54,4 +54,4 @@ In the previous architecture, we can observe the structure of the Swift applicat
 - **e. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
 - **f. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 
-#Ethics Video
+# Ethics Video
