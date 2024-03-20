@@ -41,3 +41,5 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ## Kotlin Architecture View
 
 ## Flutter Architecture View
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/7531c213-570d-4a31-972d-067fecb7336a)
+In the previous architecture, we can observe the structure of the Swift application, which follows the Model-View-ViewModel (MVVM) pattern, a well-established pattern that separates responsibilities within the application. With this pattern, we can isolate the model and data access layers from how users perceive the data, employing a mediator that manages interactions between them. This segregation helps to minimize coupling between different components of the application. Additionally, other patterns such as Repository, Application Service, and SA (Service Agent) are utilized in the architecture, along with some less apparent ones like Singleton. All of these patterns contribute to a well-organized and maintainable codebase.
