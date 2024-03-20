@@ -34,3 +34,6 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 - Pipe & Filter: for the analytics pipeline
 ## Architecture and Design Patterns used
 - **Builder**: The builder pattern is utilized in this application to construct custom app bars (CustomAppBar) dynamically with varying configurations across different views. The CustomAppBarBuilder class encapsulates the logic for creating these app bars by allowing the setting of parameters such as the right widget, screen height, screen width, and whether to show a back button. This builder pattern promotes code reusability and flexibility by separating the construction of CustomAppBar instances from their representation. In the application views the CustomAppBarBuilder is used to create a custom app bar with a specific parameter called rightwidget that can include any widget of any type. This ensures a consistent and organized way to manage app bar configurations throughout the application.
+- **Repository**: 
+- **Singleton**:
+- **MVVM*:
