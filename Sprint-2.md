@@ -33,4 +33,4 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 - Rest: for the requests with the Firebase server/database
 - Pipe & Filter: for the analytics pipeline
 ## Architecture and Design Patterns used
-- *Builder*: 
+- **Builder**: 
