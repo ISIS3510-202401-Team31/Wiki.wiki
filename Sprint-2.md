@@ -14,3 +14,5 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 ### Type 4
 
 ### Type 5
+
+# Analytics Pipeline
