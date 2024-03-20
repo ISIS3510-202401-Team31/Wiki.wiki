@@ -4,3 +4,4 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 
 ## Selected Business Questions for implementation
 ### Type 1
+- hola
