@@ -26,7 +26,8 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ### Firebase Deployment
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/dd292ea6-3f5e-4730-b202-3f916816ce08)
 
-### Other Deployment
+### Flask Deployment
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/d4d9970f-4454-4b2a-a633-7f402aef3610)
 
 ### Architecture Styles used in the deployments
 - Client-Server: 
