@@ -37,3 +37,7 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 - **Repository**: 
 - **Singleton**:
 - **MVVM**:
+
+## Kotlin Architecture View
+
+## Flutter Architecture View
