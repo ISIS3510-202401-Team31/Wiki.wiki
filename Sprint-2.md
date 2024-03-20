@@ -48,11 +48,10 @@ In the previous architecture, we can observe the structure of the Swift applicat
 
 # Implemented Features
 - **a. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
-- **b. Functionalities answering type 2 questions:**
+- **b. Functionalities answering type 2 questions:** Show the distance between the campus and the user in his profile.
+- **c. Context Aware Functionality:** Filter just for nearby restaurants according to user´s location.
+- **d. Smart Feature:** Show recommended restaurants for the user based on his preferences.
+- **e. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
+- **f. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 
-
-
-- Authentication using email and password. (Sign up request name, email, password and password confirmation)
-- Show all restaurants available sorting them alphabetically.
-- Show nearby restaurants according to user´s location.
-- 
+#Ethics Video
