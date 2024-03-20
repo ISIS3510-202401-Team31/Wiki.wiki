@@ -25,5 +25,10 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ## Candidate Deployments
 ### Firebase Deployment
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/dd292ea6-3f5e-4730-b202-3f916816ce08)
+
 ### Other Deployment
 
+### Architecture Styles used in the deployments
+- Client-Server: 
+- Rest: for the requests with the Firebase server/database
+- Pipe & Filter: for the analytics pipeline
