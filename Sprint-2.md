@@ -42,6 +42,7 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 - **MVVM**: We use the MVVM architecture for this app because it facilitates code maintenance and improves readability. Additionally, MVVM enables reactive communication between the view and the ViewModel, ensuring dynamic updates in the user interface in response to data changes. Also, MVVM gives the chance to mantain scalability, this gives the posibility to modify and extend UI elements without affecting the business logic. In last place, MVVM promotes reusability of code components, as ViewModels can be reused across multiple UI elements with different Views. This reduces redundancy and improves code consistency throughout the application.
 
 ## Kotlin Architecture View
+![Kotlin Architecture View](https://github.com/ISIS3510-202401-Team31/Wiki/assets/69691593/d4216d95-8669-4111-811a-72dcdcdb0810)
 
 ## Flutter Architecture View
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/7531c213-570d-4a31-972d-067fecb7336a)
@@ -50,6 +51,7 @@ In the previous architecture, we can observe the structure of the Swift applicat
 
 # Implemented Features
 - **a. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
+
 - **b. Functionalities answering type 2 questions:** Show the distance between the campus and the user in his profile.
 - **c. Context Aware Functionality:** Filter just for nearby restaurants according to user´s location.
 - **d. Smart Feature:** Show recommended restaurants for the user based on his preferences.
