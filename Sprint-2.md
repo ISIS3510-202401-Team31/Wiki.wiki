@@ -5,6 +5,7 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 ## Selected Business Questions for implementation
 ### Type 1
 - What features are causing the application to crash? WHY: By analyzing specific features and identifying where our app is having difficulties, we could enhance the product we are developing.
+- What are the main devices the app is being used in? Are they newer versions or older ones? WHY: This question allows us to understand the main devices and versions our app is being used in, in that way, we could attend the problem of fragmentation and make a better experience to users solving bugs and having version control.
 
 ### Type 2
 - How far (in kilometers) is the user from the campus area? WHY: Is important for the user to know how far he is from the campus so he can know why some features of the application are relevant depending in his location.
