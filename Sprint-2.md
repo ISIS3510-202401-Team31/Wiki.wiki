@@ -51,8 +51,8 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 In the previous architecture, we can observe the structure of the Swift application, which follows the Model-View-ViewModel (MVVM) pattern, a well-established pattern that separates responsibilities within the application. With this pattern, we can isolate the model and data access layers from how users perceive the data, employing a mediator that manages interactions between them. This segregation helps to minimize coupling between different components of the application. Additionally, other patterns such as Repository, Application Service, and SA (Service Agent) are utilized in the architecture, along with some less apparent ones like Singleton. All of these patterns contribute to a well-organized and maintainable codebase.
 
 # Implemented Features
-** 1. Functionalities using phone´s sensors: ** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
-** 2. Functionalities answering type 2 questions: ** Show the distance between the campus and the user in his profile.
+**1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
+**2. Functionalities answering type 2 questions: ** Show the distance between the campus and the user in his profile.
 ** 3. Context Aware Functionality: ** Filter just for nearby restaurants according to user´s location.
 ** 4. Smart Feature: ** Show recommended restaurants for the user based on his preferences.
 ** 5. User Authentication functionality: ** Authentication using email and password. (Sign up request name, email, password and password confirmation)
