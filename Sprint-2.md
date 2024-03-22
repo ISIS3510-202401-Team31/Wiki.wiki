@@ -32,14 +32,14 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/d4d9970f-4454-4b2a-a633-7f402aef3610)
 
 ### Architecture Styles used in the deployments
-- Client-Server: for the Flask server
-- Rest: for the requests with the Firebase server/database
-- Pipe & Filter: for the analytics pipeline
+- Client-Server: For the Flask server
+- Rest: For the requests with the Firebase server/database
+- Pipe & Filter: For the analytics pipeline
+
 ## Architecture and Design Patterns used
 - **Builder**: The builder pattern is utilized in this application to construct custom app bars (CustomAppBar) dynamically with varying configurations across different views. The CustomAppBarBuilder class encapsulates the logic for creating these app bars by allowing the setting of parameters such as the right widget, screen height, screen width, and whether to show a back button. This builder pattern promotes code reusability and flexibility by separating the construction of CustomAppBar instances from their representation. In the application views the CustomAppBarBuilder is used to create a custom app bar with a specific parameter called rightwidget that can include any widget of any type. This ensures a consistent and organized way to manage app bar configurations throughout the application.
-- **Repository**: 
-- **Singleton**:
-- **Factory**:
+- **Repository**: In our project, we opted for the Repository pattern to address the need for a unified and flexible data access layer. The Repository serves as an intermediary between the application's business logic and various data sources, such as databases or external APIs. It abstracts away the complexities of data storage and retrieval by providing a clean and consistent interface for accessing data entities. This abstraction allows us to decouple the business logic from the specifics of data storage, promoting modularity and easing maintenance. 
+- **Singleton**: The implementation of the Singleton pattern in the firebase_service.dart file establishes a singular instance of the Firebase database and backend endpoint URL deployed on an AWS Server, providing centralized access to these critical resources throughout the Flutter application. This approach not only optimizes resource usage by avoiding redundant instantiation but also ensures data consistency and facilitates maintenance through a unified point of access. Singleton design promotes scalability and simplifies code management by encapsulating the creation and management of instances, thereby enhancing the application's efficiency and maintainability.
 - **MVVM**: We use the MVVM architecture for this app because it facilitates code maintenance and improves readability. Additionally, MVVM enables reactive communication between the view and the ViewModel, ensuring dynamic updates in the user interface in response to data changes. Also, MVVM gives the chance to mantain scalability, this gives the posibility to modify and extend UI elements without affecting the business logic. In last place, MVVM promotes reusability of code components, as ViewModels can be reused across multiple UI elements with different Views. This reduces redundancy and improves code consistency throughout the application.
 
 ## Kotlin Architecture View
