@@ -32,11 +32,18 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/d4d9970f-4454-4b2a-a633-7f402aef3610)
 
 ### Architecture Styles used in the deployments
-- Client-Server: For the Flask server
-- Rest: For the requests with the Firebase server/database
-- Pipe & Filter: For the analytics pipeline
+
+
+Implementing architectural styles such as Client-Server for the Flask server, REST for Firebase server/database requests, and Pipe & Filter for the analytics pipeline brings significant benefits to the overall deployment framework:
+
+- **Client-Server:** By adhering to the Client-Server architecture for the Flask server, we ensure a clear separation of concerns between client-side interfaces and server-side logic. This separation enhances modularity, facilitating easier updates and replacements of individual components without disrupting the entire system.
+
+- **REST:** Embracing REST architecture for requests with the Firebase server/database establishes a standardized approach to interactions between systems, fostering interoperability and smooth integration. RESTful APIs offer a uniform interface for accessing and manipulating resources, simplifying communication between different software components.
+
+- **Pipe & Filter:** Leveraging Pipe & Filter architecture for the analytics pipeline allows us to create modular, reusable components for data processing. This architectural style promotes flexibility by enabling the construction of pipelines composed of independent processing steps, each performing specific tasks or transformations on the data. Breaking down the analytics process into discrete filters connected via pipes results in a highly adaptable and scalable pipeline. 
 
 ## Architecture and Design Patterns used
+
 - **Builder**: The builder pattern is utilized in this application to construct custom app bars (CustomAppBar) dynamically with varying configurations across different views. The CustomAppBarBuilder class encapsulates the logic for creating these app bars by allowing the setting of parameters such as the right widget, screen height, screen width, and whether to show a back button. This builder pattern promotes code reusability and flexibility by separating the construction of CustomAppBar instances from their representation. In the application views the CustomAppBarBuilder is used to create a custom app bar with a specific parameter called rightwidget that can include any widget of any type. This ensures a consistent and organized way to manage app bar configurations throughout the application.
 - **Repository**: In our project, we opted for the Repository pattern to address the need for a unified and flexible data access layer. The Repository serves as an intermediary between the application's business logic and various data sources, such as databases or external APIs. It abstracts away the complexities of data storage and retrieval by providing a clean and consistent interface for accessing data entities. This abstraction allows us to decouple the business logic from the specifics of data storage, promoting modularity and easing maintenance. 
 - **Singleton**: The implementation of the Singleton pattern in the firebase_service.dart file establishes a singular instance of the Firebase database and backend endpoint URL deployed on an AWS Server, providing centralized access to these critical resources throughout the Flutter application. This approach not only optimizes resource usage by avoiding redundant instantiation but also ensures data consistency and facilitates maintenance through a unified point of access. Singleton design promotes scalability and simplifies code management by encapsulating the creation and management of instances, thereby enhancing the application's efficiency and maintainability.
