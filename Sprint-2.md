@@ -24,6 +24,11 @@ What we aim to achieve with this pipeline is to gather data from mobile devices.
 
 # Architectural Design
 ## Diagrams and Rationale
+![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78369609/34bd7b30-a291-4612-aa21-77cca6df34a9)
+
+
+In the initial architecture diagram, we outline the foundational structure of our application, recognizing that it's subject to evolution through forthcoming sprints, as per the ethos of design thinking. Envisioning a central server unit with at least two pairs of in-sequence servers, we anticipate a manageable volume of requests, necessitating two internal servers: one serving as the primary server and the other as an active fallback in case of failure. Load balancing mechanisms ensure equitable distribution of tasks, with a failover system transferring all load to the operational server until the fault is rectified. Each internal server comprises two distinct components: one managing HTTP request input/output and the other handling business logic and CRUD operations, adaptable to future architecture and framework decisions. The web server orchestrates HTTP traffic, coordinating with application servers to fulfill requests, while these servers, in turn, interface with a repository to interact with the database for CRUD operations, ensuring uninterrupted application functionality. Additionally, an analytics server, implementing a pipe and filter model, dynamically computes analytics-driven insights, connected to the main server via an external service adapter.
+
 ## Candidate Deployments
 ### Firebase Deployment
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/dd292ea6-3f5e-4730-b202-3f916816ce08)
