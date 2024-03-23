@@ -89,20 +89,29 @@ https://github.com/ISIS3510-202401-Team31/Flutter/releases/tag/v1.0.0
 ## Flutter Project
 
 https://github.com/orgs/ISIS3510-202401-Team31/projects/2
+
 https://github.com/ISIS3510-202401-Team31/Flutter/pulls?q=is%3Apr+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Flutter/issues?q=is%3Aissue+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Flutter/milestones
 
 ## Backend Project
 
 https://github.com/orgs/ISIS3510-202401-Team31/projects/4
+
 https://github.com/ISIS3510-202401-Team31/Backend/pulls?q=is%3Apr+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Backend/issues?q=is%3Aissue+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Backend/milestones
 
 ## Analytics Project
 
 https://github.com/orgs/ISIS3510-202401-Team31/projects/5
+
 https://github.com/ISIS3510-202401-Team31/Analytics/pulls?q=is%3Apr+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Analytics/issues?q=is%3Aissue+is%3Aclosed
+
 https://github.com/ISIS3510-202401-Team31/Analytics/milestones
