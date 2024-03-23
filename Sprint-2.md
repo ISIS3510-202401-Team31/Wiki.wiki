@@ -12,12 +12,6 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 - What are the most visited restaurants of the ones suggested by the app that users visit? WHY: Users could see in their screen the most visited restaurants by students
 -What are the user´s favorite dishes of the restaurants visited? WHY: User could see in the screen the plates he/she likes the most depending on the quantity bought. (David Rincón)
 
-### Type 3
-
-### Type 4
-
-### Type 5
-
 # Analytics Pipeline
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/875c06bf-3a35-4f2f-ba1b-ff578e5764ea)
 
@@ -61,7 +55,7 @@ Implementing architectural styles such as Client-Server for the Flask server, RE
 ## Flutter Architecture View
 ![image](https://github.com/ISIS3510-202401-Team31/Wiki/assets/78225654/7531c213-570d-4a31-972d-067fecb7336a)
 
-In the previous architecture, we can observe the structure of the Swift application, which follows the Model-View-ViewModel (MVVM) pattern, a well-established pattern that separates responsibilities within the application. With this pattern, we can isolate the model and data access layers from how users perceive the data, employing a mediator that manages interactions between them. This segregation helps to minimize coupling between different components of the application. Additionally, other patterns such as Repository, Application Service, and SA (Service Agent) are utilized in the architecture, along with some less apparent ones like Singleton. All of these patterns contribute to a well-organized and maintainable codebase.
+In the previous architecture, we can observe the structure of the Flutter application, which follows the Model-View-ViewModel (MVVM) pattern, a well-established pattern that separates responsibilities within the application. With this pattern, we can isolate the model and data access layers from how users perceive the data, employing a mediator that manages interactions between them. This segregation helps to minimize coupling between different components of the application. 
 
 # Implemented Features
 **1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
@@ -77,3 +71,34 @@ In the previous architecture, we can observe the structure of the Swift applicat
 **6. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 
 # Ethics Video
+
+# Application Release
+
+## Flutter
+
+https://github.com/ISIS3510-202401-Team31/Flutter/releases/tag/v1.0.0
+
+## Kotlin
+
+# Tools Evidence
+
+## Flutter Project
+
+https://github.com/orgs/ISIS3510-202401-Team31/projects/2
+https://github.com/ISIS3510-202401-Team31/Flutter/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Flutter/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Flutter/milestones
+
+## Backend Project
+
+https://github.com/orgs/ISIS3510-202401-Team31/projects/4
+https://github.com/ISIS3510-202401-Team31/Backend/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Backend/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Backend/milestones
+
+## Analytics Project
+
+https://github.com/orgs/ISIS3510-202401-Team31/projects/5
+https://github.com/ISIS3510-202401-Team31/Analytics/pulls?q=is%3Apr+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Analytics/issues?q=is%3Aissue+is%3Aclosed
+https://github.com/ISIS3510-202401-Team31/Analytics/milestones
