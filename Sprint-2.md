@@ -10,6 +10,7 @@ We didn´t receive any feedback regarding the business questions, so, we keep wo
 ### Type 2
 - How far (in kilometers) is the user from the campus area? WHY: Is important for the user to know how far he is from the campus so he can know why some features of the application are relevant depending in his location.
 - What are the most visited restaurants of the ones suggested by the app that users visit? WHY: Users could see in their screen the most visited restaurants by students
+-What are the user´s favorite dishes of the restaurants visited? WHY: User could see in the screen the plates he/she likes the most depending on the quantity bought. (David Rincón)
 
 ### Type 3
 
