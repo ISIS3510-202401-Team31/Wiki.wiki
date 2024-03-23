@@ -72,11 +72,15 @@ In the previous architecture, we can observe the structure of the Flutter applic
 
 # Ethics Video
 
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_diaza2_uniandes_edu_co/EZbVLH39EhtMrKUgYP3j2v0B162Ecf-cpxJM5ILqeoL0ng
+
 # Application Release
 
 ## Flutter
 
 https://github.com/ISIS3510-202401-Team31/Flutter/releases/tag/v1.0.0
+
+**!!!!The endpoint for the smart feature API is running in an AWS server that is shut down for the moment due to financial reasons, if tested is needed please contact m.diaza2@uniandes.edu.co**
 
 ## Kotlin
 
