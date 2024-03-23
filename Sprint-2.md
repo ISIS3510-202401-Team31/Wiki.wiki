@@ -85,6 +85,8 @@ https://github.com/ISIS3510-202401-Team31/Flutter/releases/tag/v1.0.0
 
 ## Kotlin
 
+https://github.com/ISIS3510-202401-Team31/Android-Kotlin/releases/tag/V0.1
+
 # Tools Evidence
 
 ## Flutter Project
