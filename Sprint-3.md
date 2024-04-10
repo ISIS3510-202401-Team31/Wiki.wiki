@@ -1,0 +1,64 @@
+# Corrections/Improvements from Sprint 2
+
+# Connectivity scenarios
+
+# Business Questions
+
+# Implemented Features
+
+**1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. The user is able to take a picture for his profile.
+
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+**2. Functionalities answering type 2 questions:** Show the distance between the campus and the user in his profile.
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+**3. Context Aware Functionality:** Filter just for nearby restaurants according to user´s location.
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+**4. Smart Feature:** Show recommended restaurants for the user based on his preferences.
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+**5. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+**6. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
+* **Eventual connectivity Strategy(ies):** 
+
+* **Local Storage Strategy(ies):** 
+
+* **Multi-Threading Strategy(ies):**
+
+* **Caching Strategy(ies):**
+
+# Ethics Video
