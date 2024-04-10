@@ -75,7 +75,9 @@
 
 # Tools Evidence
 ## Kotlin Project
+https://github.com/orgs/ISIS3510-202401-Team31/projects/3
 
+https://github.com/ISIS3510-202401-Team31/Android-Kotlin/milestone/2
 ## Flutter Project
 
 https://github.com/orgs/ISIS3510-202401-Team31/projects/2
