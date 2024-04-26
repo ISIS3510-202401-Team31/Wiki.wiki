@@ -22,5 +22,5 @@ This is the Wiki for our Mobile App Development Course
   * [MS6](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS6)
   * [MS7](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS7)
   * [MS8](https://github.com/ISIS3510-202401-Team31/Wiki/wiki/MS8)
-- [Sprint 3] (https://github.com/ISIS3510-202401-Team31/Android-Kotlin/wiki/Sprint-3)
+- [Sprint 3](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/wiki/Sprint-3)
 
